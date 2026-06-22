@@ -104,9 +104,9 @@ DATASETS = [
 
 
 DB_URL = os.getenv("DATABASE_URL")
-print(DB_URL)
+
 BUCKET = os.getenv("S3_BUCKET_RAW", "volanno-aviation-data-raw")
-print(BUCKET)
+
 s3 = boto3.client("s3",
     endpoint_url=os.getenv("S3_ENDPOINT_URL"),
     aws_access_key_id=os.getenv("S3_ACCESS_KEY"),

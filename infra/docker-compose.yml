@@ -20,8 +20,8 @@ services:
     image: minio/minio:latest
     command: server /data --console-address ":9001"
     environment:
-      MINIO_ROOT_USER: minioadmin
-      MINIO_ROOT_PASSWORD: minioadmin
+      MINIO_ROOT_USER: AKIAQKL6IPB36QMXH3GJ
+      MINIO_ROOT_PASSWORD: MBSzhaEHa0/FdRVUvZf2UEeJk2+omzsOpHYIv6vI
     ports:
       - "9000:9000"   # S3 API
       - "9001:9001"   # Web console
