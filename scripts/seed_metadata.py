@@ -7,7 +7,6 @@ from dotenv import load_dotenv
 BASE_DIR = Path(__file__).resolve().parent.parent
 ENV_PATH = BASE_DIR / "infra" / ".env"
 load_dotenv(dotenv_path=ENV_PATH)
-print("DATABASE_URL =", os.getenv("DATABASE_URL"))
  
 DATASETS = [
     {
