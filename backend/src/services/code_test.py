@@ -1,3 +1,4 @@
+'''
 import re
 from dataclasses import dataclass
 from datetime import date
@@ -5,15 +6,14 @@ import psycopg
 import os
 from dotenv import load_dotenv
 from pathlib import Path
-''' <- Use when calling to DB
+<- Use when calling to DB
 BASE_DIR = Path(__file__).resolve().parent.parent.parent.parent
-ENV_PATH = BASE_DIR / "infra" / ".env"
-load_dotenv(dotenv_path=ENV_PATH)
+ENV_PATH = BASE_DIR /"infra" / ".env"
 DB_URL = os.getenv("DATABASE_URL")
 with psycopg.connect(DB_URL, autocommit=True) as conn, conn.cursor() as cur: # Extracts dataset names from aviation_metadata db
     cur.execute("SELECT name FROM datasets")
     dataset_names = [row[0] for row in cur.fetchall()]
-'''
+
 
 DATE_PATTERNS = [
     (r"(\d{4})-(\d{2})-(\d{2})", "i"),                          # 2024-01-15
@@ -98,3 +98,4 @@ for pat, kind in DATE_PATTERNS: # Checks the kind of pattern
                 continue
             
 print(file_date)
+'''
