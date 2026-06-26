@@ -3,7 +3,11 @@ from dataclasses import dataclass
 from sqlalchemy.orm import Session
 from sqlalchemy import text
 from src.services.parse_query import ParsedQuery
- 
+
+TEMPORAL_VALUE_KEYWORDS = {
+    "recent", "latest", "new", "updated", "current"
+} # For words that should not be considered important
+
 @dataclass
 class FileRecord:
     file_id: int
@@ -44,16 +48,26 @@ def recognize(db: Session, q: ParsedQuery) -> FileRecord | None:
  
     return FileRecord(*row) if row else None
  
+
+
 def _score_datasets(candidates, q: ParsedQuery) -> int | None:
     """Return the id of the best-scoring dataset, or None."""
     scores = {}
     for ds_id, name, keywords in candidates:
         score = 0
+        if q.dataset_hint in TEMPORAL_VALUE_KEYWORDS:
+            for kw in q.keywords:
+                if kw not in TEMPORAL_VALUE_KEYWORDS:
+                    q.dataset_hint = kw
+                    break
+
+        
         if q.dataset_hint and q.dataset_hint in name:
             score += 10
+
         for kw in (keywords or []):
             if kw in q.keywords:
-                score += 1
+                    score += 1
         if score > 0:
             scores[ds_id] = score
     if not scores:

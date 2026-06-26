@@ -10,8 +10,8 @@ BUCKET = os.getenv("S3_BUCKET_RAW", "volanno-aviation-data-raw")
 s3 = boto3.client(
     "s3",
     endpoint_url=os.getenv("S3_ENDPOINT_URL", "http://localhost:9000"),
-    aws_access_key_id=os.getenv("S3_ACCESS_KEY", "minioadmin"),
-    aws_secret_access_key=os.getenv("S3_SECRET_KEY", "minioadmin"),
+    aws_access_key_id=os.getenv("S3_ACCESS_KEY", "AKIAQKL6IPB36QMXH3GJ"),
+    aws_secret_access_key=os.getenv("S3_SECRET_KEY", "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"),
 )
  
 try:

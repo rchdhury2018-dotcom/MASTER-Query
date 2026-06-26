@@ -24,16 +24,16 @@ DATASETS = [
         "source_url": "https://www.bts.gov/latch/latch-data",
         "refresh_cadence": "static",
         "license": "Public domain", # All files are public
-        "keywords": ["local", "area", "transportation", "home", "latch", "household", "characteristics", "2017", "recent", "local area transportation characteristics for households"]
+        "keywords": ["local", "area", "transportation", "home", "latch", "household", "characteristics", "2017", "local area transportation characteristics for households"]
 
     },
     {
-        "name": "nhts_2022_datasets",
-        "description": "2022 National Household Travel data",
+        "name": "nhts_2022_dataset_hhv2pub",
+        "description": "2022 National Household Travel data Version 2",
         "source_url": "https://nhts.ornl.gov/downloads",
         "refresh_cadence": "static",
         "license": "Public domain",
-        "keywords": ["national", "household travel", "personal travel", "2022", "survey", "nhts", "recent", "national household travel survey"]
+        "keywords": ["national", "household travel", "version 2", "hhv2pub", "public", "2022", "survey", "nhts", "national household travel survey"]
     },
     {
         "name": "ntd_2026_complete_monthly_ridership",
@@ -41,15 +41,15 @@ DATASETS = [
         "source_url": "https://www.transit.dot.gov/ntd/ntd-data",
         "refresh_cadence": "annual",
         "license": "Public domain",
-        "keywords": ["2026", "monthly", "complete", "ridership", "ntd", "national transit", "complete monthly ridership", "recent"]
+        "keywords": ["2026", "monthly", "complete", "ridership", "ntd", "national transit", "complete monthly ridership"]
     },
     {
-        "name": "nhtsa_fars_2024_national",
-        "description": "2024 National NHTSA Fatality Analysis Report",
+        "name": "nhtsa_fars_2024_national_acc",
+        "description": "2024 National NHTSA ACC Fatality Analysis Report",
         "source_url": "https://www.nhtsa.gov/file-downloads?p=nhtsa/downloads/FARS/2024/National/",
         "refresh_cadence": "annual",
         "license": "Public domain",
-        "keywords": ["2024", "far", "fatality", "nhtsa", "national", "fatality analysis", "fatality analysis reporting", "national highway traffic safety administration", "recent"]
+        "keywords": ["2024", "far", "fatality", "nhtsa", "acc", "adaptive cruise control", "national", "fatality analysis", "fatality analysis reporting", "national highway traffic safety administration"]
     },
     {
         "name": "commute_2020_acs",
@@ -57,15 +57,15 @@ DATASETS = [
         "source_url": "https://www.census.gov/topics/employment/commuting/data/tables.html",
         "refresh_cadence": "annual",
         "license": "Public domain",
-        "keywords": ["2016", "2020", "acs", "commute", "U.S.", "Puerto Rico", "recent"]
+        "keywords": ["2016", "2020", "acs", "commute", "U.S.", "Puerto Rico"]
     },
     {
-        "name": "phmsa_mile_and_facility_data_ungs",
-        "description": "2017-Present PHMSA Underground Natural Gas data",
+        "name": "phmsa_mile_and_facility_data_ungs_2025",
+        "description": "2025 PHMSA Underground Natural Gas data",
         "source_url": "https://www.phmsa.dot.gov/data-and-statistics/pipeline/gas-distribution-gas-gathering-gas-transmission-hazardous-liquids",
         "refresh_cadence": "annual",
         "license": "Public domain",
-        "keywords": ["recent", "underground", "natural gas", "ungs", "gas", "phmsa", "pipeline and hazardous materials safety administration"]
+        "keywords": ["2025", "underground", "natural gas", "ungs", "gas", "phmsa", "pipeline and hazardous materials safety administration"]
     },
     {
         "name": "afdc_alabama_ev",
@@ -81,7 +81,7 @@ DATASETS = [
         "source_url": "https://data.bts.gov/Research-and-Statistics/Transportation-Services-Index-and-Seasonally-Adjus/bw6n-ddqk/data_preview",
         "refresh_cadence": "monthly",
         "license": "Public domain",
-        "keywords": ["tsi", "volume of freight", "volume of passenger", "transportation", "freight", "passenger", "recent", "transportation services index"]
+        "keywords": ["tsi", "volume of freight", "volume of passenger", "transportation", "freight", "passenger", "transportation services index"]
     },
     {
         "name": "nhtsa_fars_api_list",

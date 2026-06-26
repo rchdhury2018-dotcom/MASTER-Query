@@ -20,14 +20,12 @@ MONTHS = {
     "October": 10, "November": 11, "December": 12
 }
 
-
-
 STOPWORDS = {
     "what", "the", "is", "a", "an", "and", "or", "in", "on",
     "to", "for", "of", "with", "by", "as", "at", "it", 
     "this", "that", "these", "those", "be", "are", "was", "were", "been", 
     "i", "you", "he", "she", "they", "we", "how", "why", "when", "where",
-    "are"
+    "are", "just", "give", "me"
 }
  
 @dataclass
@@ -65,6 +63,13 @@ def _tokenize(text) -> list[str]:
     
     return tokens
 
+def _is_date_token(token):
+    return (
+        token.isdigit() or
+        re.fullmatch(r"\d{4}-\d{2}-\d{2}", token) or
+        re.fullmatch(r"(\d{1,2})/(\d{1,2})/(\d{4})", token) or
+        re.fullmatch(r"(?:January|February|...) (\d{1,2}),? (\d{4})", token)
+    )
 
 def _extract_dataset_hint(text):
     if not text:
@@ -75,9 +80,11 @@ def _extract_dataset_hint(text):
 
     tokens = _tokenize(text)
 
-    # Take first word as fallback
-    if tokens:
-        return tokens[0]
+    # Take first noun-word as fallback
+
+    for token in tokens:
+        if not _is_date_token(token):
+            return token
     return None
 
 
