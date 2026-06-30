@@ -7,7 +7,20 @@ from dotenv import load_dotenv
 BASE_DIR = Path(__file__).resolve().parent.parent
 ENV_PATH = BASE_DIR / "infra" / ".env"
 load_dotenv(dotenv_path=ENV_PATH)
- 
+
+def expand_years(keywords):
+    years = sorted(int(k) for k in keywords if k.isdigit() and len(k) == 4) # Checks if start and end years exist and sorts them
+
+    expanded = []
+    if len(years) >= 2:
+        start, end = years[0], years[-1] 
+        expanded.extend(str(y) for y in range(start, end + 1)) # Expands the range between start and end years
+
+    # Add non-year keywords
+    expanded.extend(k for k in keywords if not (k.isdigit() and len(k) == 4))
+
+    return expanded
+
 DATASETS = [
     {
         "name": "nts_fatalities_by_mode",
@@ -49,15 +62,15 @@ DATASETS = [
         "source_url": "https://www.nhtsa.gov/file-downloads?p=nhtsa/downloads/FARS/2024/National/",
         "refresh_cadence": "annual",
         "license": "Public domain",
-        "keywords": ["2024", "far", "fatality", "nhtsa", "acc", "adaptive cruise control", "national", "fatality analysis", "fatality analysis reporting", "national highway traffic safety administration"]
+        "keywords": ["2024", "far", "fatality", "nhtsa", "acc", "adaptive", "cruise", "control", "national", "fatality", "analysis", "reporting", "national", "highway", "traffic", "safety", "administration"]
     },
     {
-        "name": "commute_2020_acs",
-        "description": "2016-2020 U.S. and Puerto Rico commute data",
+        "name": "commute_2016_to_2020_acs_to_work_table_1",
+        "description": "2016-2020 U.S. and Puerto Rico commute to work data",
         "source_url": "https://www.census.gov/topics/employment/commuting/data/tables.html",
         "refresh_cadence": "annual",
         "license": "Public domain",
-        "keywords": ["2016", "2020", "acs", "commute", "U.S.", "Puerto Rico"]
+        "keywords": expand_years(["2016", "2020", "2016-2020", "acs", "commute", "U.S.", "Puerto Rico", "table 1", "1st table", "first"])
     },
     {
         "name": "phmsa_mile_and_facility_data_ungs_2025",
@@ -65,7 +78,7 @@ DATASETS = [
         "source_url": "https://www.phmsa.dot.gov/data-and-statistics/pipeline/gas-distribution-gas-gathering-gas-transmission-hazardous-liquids",
         "refresh_cadence": "annual",
         "license": "Public domain",
-        "keywords": ["2025", "underground", "natural gas", "ungs", "gas", "phmsa", "pipeline and hazardous materials safety administration"]
+        "keywords": ["2025", "underground", "natural gas", "ungs", "gas", "phmsa", "pipeline", "and", "hazardous", "materials", "safety", "administration"]
     },
     {
         "name": "afdc_alabama_ev",
@@ -73,7 +86,7 @@ DATASETS = [
         "source_url": "https://afdc.energy.gov/corridors",
         "refresh_cadence": "near-real-time",
         "license": "Public domain",
-        "keywords": ["alabama", "ev", "electric vehicle", "electrical vehicle", "afdc", "alternative fuel"]
+        "keywords": ["alabama", "ev", "electric", "electrical", "vehicle", "afdc", "alternative", "fuel"]
     },
     {
         "name": "tsi",
@@ -81,7 +94,7 @@ DATASETS = [
         "source_url": "https://data.bts.gov/Research-and-Statistics/Transportation-Services-Index-and-Seasonally-Adjus/bw6n-ddqk/data_preview",
         "refresh_cadence": "monthly",
         "license": "Public domain",
-        "keywords": ["tsi", "volume of freight", "volume of passenger", "transportation", "freight", "passenger", "transportation services index"]
+        "keywords": ["tsi", "freight", "passenger", "volume", "transportation", "transportation", "services", "index"]
     },
     {
         "name": "nhtsa_fars_api_list",
@@ -89,8 +102,51 @@ DATASETS = [
         "source_url": "https://crashviewer.nhtsa.dot.gov/crashviewer/crashapi",
         "refresh_cadence": "annual",
         "license": "Public domain",
-        "keywords": ["api", "far", "nhtsa", "national", "fatality", "fatality analysis", "fatality analysis reporting", "national highway traffic safety administration", "crash", "list", "crash list"]
+        "keywords": ["api", "far", "nhtsa", "national", "fatality", "analysis", "reporting", "highway", "traffic", "safety", "administration", "crash", "list", "crash", "list"]
+    },
+    {
+        "name": "commute_2011_to_2015_acs_to_work_table_1",
+        "description": "2011-2015 U.S. and Puerto Rico commute to work data",
+        "source_url": "https://www.census.gov/topics/employment/commuting/guidance/flows.html",
+        "refresh_cadence": "annual",
+        "license": "Public domain",
+        "keywords": expand_years(["2011", "2015", "2011-2015", "acs", "commute", "u.s.", "puerto", "rico", "table", "1", "1st", "first"])
+    },
+    {
+        "name": "fta_fred_public_transit_ridership_unlinked_passenger_trips",
+        "description": "FTA/FRED public transit ridership data",
+        "source_url": "https://fred.stlouisfed.org/series/TRANSIT",
+        "refresh_cadence": "monthly",
+        "license": "Public domain",
+        "keywords": ["fred", "fta", "federal", "reserve", "economic", "data", "unlinked", "passenger", "trips", "public", "transit", "ridership"]
+    },
+    {
+        "name": "bts_freight_indicators_supply_chain_trucking_rail_monthly",
+        "description": "BTS Supply Chain and Freight Indicators data",
+        "source_url": "https://data.bts.gov/Research-and-Statistics/Supply-Chain-and-Freight-Indicators/y5ut-ibwt/data_preview",
+        "refresh_cadence": "monthly",
+        "license": "Public domain",
+        "keywords": ["bts", "freight", "indicator", "supply", "chain", "trucking", "rail", "monthly"]
+    },
+    {
+        "name": "faa_data_gov_ntad_aviation_facilities",
+        "description": "NTAD Aviation Facility data",
+        "source_url": "https://catalog.data.gov/dataset/aviation-facilities?from_hint=eyJxIjoiRkFBIE5hdGlvbmFsIiwic29ydCI6InJlbGV2YW5jZSJ9",
+        "refresh_cadence": "mixed",
+        "license": "Public domain",
+        "keywords": ["gov", "ntad", "faa", "aviation", "facilities", "national", "transportation", "atlas", "database"]
+    },
+    {
+        "name": "dfw_airport_dallas_passenger_stats_may_2026_monthly",
+        "description": "NTAD Aviation Facility data",
+        "source_url": "https://catalog.data.gov/dataset/aviation-facilities?from_hint=eyJxIjoiRkFBIE5hdGlvbmFsIiwic29ydCI6InJlbGV2YW5jZSJ9",
+        "refresh_cadence": "mixed",
+        "license": "Public domain",
+        "keywords": ["dfw", "dallas", "fort", "worth", "international", "airport", "passenger", "may", "2026"]
     }
+
+
+
 
 
 

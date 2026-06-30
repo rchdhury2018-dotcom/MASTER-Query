@@ -21,7 +21,7 @@ except ClientError:
     print(f"Created bucket {BUCKET}")
  
 uploaded = 0
-for path in DATA_SEEDS.rglob("*"):
+for path in DATA_SEEDS.rglob("*"): # Recursively finds all paths to files
     if path.is_file():
         key = str(path.relative_to(DATA_SEEDS)).replace("\\", "/")
         s3.upload_file(str(path), BUCKET, key)
