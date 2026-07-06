@@ -12,7 +12,7 @@ class DashboardWindow:
     def __init__(self, root: tk.Tk):
         self.root = root
         self.answer_window = None
-
+        self.placeholder = None
         root.title("MASTER • Query")
         root.geometry("900x600")
 
@@ -46,36 +46,39 @@ class DashboardWindow:
             search_frame,
             textvariable=self.query_var,
             font=("Arial", 12),
-            width=60
+            width=60,
         )
 
-        placeholder = "Enter your query (e.g. 'opsnet for 2024')"
+        self.entry.config(fg="grey")
+        self.placeholder = "Enter your query (e.g. 'opsnet for 2024')"
 
         def on_focus_in(event):
-            if self.entry.get() == placeholder:
+            if self.entry.get() == self.placeholder:
                 self.entry.delete(0, tk.END)
                 self.entry.config(fg="black")
 
         def on_focus_out(event):
             if self.entry.get() == "":
-                self.entry.insert(0, placeholder)
+                self.entry.insert(0, self.placeholder)
                 self.entry.config(fg="grey")
+        
+
                 
-        self.entry.insert(0, placeholder)
+        self.entry.insert(0, self.placeholder)
         self.entry.bind("<FocusIn>", on_focus_in)
         self.entry.bind("<FocusOut>", on_focus_out)
-        self.entry.pack(side="left", fill="x", expand=True)
+        self.entry.bind("<Return>", self._submit) # This is for the enter button
+        self.entry.pack(side="left", fill="x", pady=5, expand=True)
 
         tk.Button(
             search_frame,
             text="Search",
             command=self._submit
-        ).pack(side="left", padx=10)
+        ).pack(side="right", padx=10)
 
         # ================= MAIN PANEL =================
         self.main_panel = tk.Frame(root, bg="white", highlightthickness=1, highlightbackground="#ccc")
         self.main_panel.pack(fill="both", expand=True, padx=20, pady=20)
-
         self._show_empty_state()
 
     # ================= EMPTY STATE =================
@@ -100,10 +103,10 @@ class DashboardWindow:
         ).place(x=340, y=300)
     
     # ================= SUBMIT QUERY =================
-    def _submit(self):
+    def _submit(self, event=None):
         query = self.query_var.get().strip()
 
-        if not query:
+        if not query or (query == self.placeholder):
             messagebox.showwarning("Empty query", "Type a query first.")
             return
 
@@ -138,7 +141,8 @@ class DashboardWindow:
             font=("Arial", 14),
             fg="gray",
             bg="white"
-        ).pack(expand=True)
+        ).pack(fill="both", expand=True)
+        self.root.update_idletasks()
 
     # ================= RESULT STATE =================
     def _show_result(self, resp):

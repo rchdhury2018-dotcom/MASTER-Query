@@ -19,7 +19,7 @@ def main():
 
         root.destroy()        # close Tkinter window
 
-    root.protocol("WM_DELETE_WINDOW", on_close)
+    root.protocol("WM_DELETE_WINDOW", on_close) # When user closes window, the function will terminate subprocess
     DashboardWindow(root)
     root.mainloop()
 
