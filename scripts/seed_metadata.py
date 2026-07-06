@@ -58,7 +58,7 @@ DATASETS = [
         "source_url": "https://www.bts.gov/topics/national-transportation-statistics",
         "refresh_cadence": "monthly",
         "license": "Public domain", # All files are public
-        "keywords": expand_years(["1960", "2025", "bts", "national", "transportation", "fatalities", "nts", "mode"])
+        "keywords": expand_years(["1960", "2025", "bts", "national", "transportation", "fatalities", "nts", "statistics", "mode"])
 
     },
     {
@@ -67,7 +67,7 @@ DATASETS = [
         "source_url": "https://www.bts.gov/topics/national-transportation-statistics",
         "refresh_cadence": "monthly",
         "license": "Public domain", # All files are public
-        "keywords": expand_years(["1960", "2025", "bts", "national", "transportation", "mileage", "nts", "pipeline", "gas", "oil", "us"])
+        "keywords": expand_years(["1960", "2025", "bts", "national", "transportation", "mileage", "nts", "statistics", "pipeline", "gas", "oil", "us"])
 
     },
     {
@@ -76,7 +76,7 @@ DATASETS = [
         "source_url": "https://www.bts.gov/topics/national-transportation-statistics",
         "refresh_cadence": "monthly",
         "license": "Public domain", # All files are public
-        "keywords": expand_years(["1965", "2025", "bts", "national", "us", "nts", "air", "carrier", "general", "aviation", "fleet"])
+        "keywords": expand_years(["1965", "2025", "bts", "national", "us", "nts", "transportation", "statistics", "air", "carrier", "general", "aviation", "fleet"])
 
     },
     {
@@ -85,7 +85,7 @@ DATASETS = [
         "source_url": "https://www.bts.gov/topics/national-transportation-statistics",
         "refresh_cadence": "monthly",
         "license": "Public domain", # All files are public
-        "keywords": expand_years(["1963", "2025", "us", "bts", "national", "highway", "nts", "noise", "barrier", "construction"])
+        "keywords": expand_years(["1963", "2025", "us", "bts", "national", "highway", "nts", "transportation", "statistics", "noise", "barrier", "construction"])
 
     },
     {
@@ -94,7 +94,7 @@ DATASETS = [
         "source_url": "https://www.bts.gov/topics/national-transportation-statistics",
         "refresh_cadence": "monthly",
         "license": "Public domain", # All files are public
-        "keywords": expand_years(["1975", "2025", "us", "bts", "national", "carbon", "nts", "dioxide", "co2", "energy", "emissions", "sector"])
+        "keywords": expand_years(["1975", "2025", "us", "bts", "national", "carbon", "nts", "transportation", "statistics", "dioxide", "co2", "energy", "emissions", "sector"])
 
     },
     {
@@ -103,7 +103,7 @@ DATASETS = [
         "source_url": "https://www.bts.gov/topics/national-transportation-statistics",
         "refresh_cadence": "monthly",
         "license": "Public domain", # All files are public
-        "keywords": expand_years(["1960", "2025", "bts", "national", "nts", "certificated", "air", "carrier", "fuel", "consumption", "travel"])
+        "keywords": expand_years(["1960", "2025", "bts", "national", "nts", "transportation", "statistics", "certificated", "air", "carrier", "fuel", "consumption", "travel"])
 
     },
     {
@@ -112,7 +112,25 @@ DATASETS = [
         "source_url": "https://www.bts.gov/topics/national-transportation-statistics",
         "refresh_cadence": "monthly",
         "license": "Public domain", # All files are public
-        "keywords": expand_years(["1960", "2025", "bts", "motor", "nts", "vehicle", "safety", "fatalities", "fatality"])
+        "keywords": expand_years(["1960", "2025", "bts", "motor", "nts", "transportation", "statistics", "vehicle", "safety", "fatalities", "fatality"])
+
+    },
+    {
+        "name": "bts_nts_motor_vehicle_fatalities_vmt_rates_by_highway_functional_system",
+        "description": "NTS Motor Vehicle Fatalities, Vehicle-Miles, and Associated Rates by Highway Functional System data",
+        "source_url": "https://www.bts.gov/topics/national-transportation-statistics",
+        "refresh_cadence": "monthly",
+        "license": "Public domain", # All files are public
+        "keywords": expand_years(["1980", "2024", "bts", "nts", "transportation", "statistics", "motor", "vehicle", "fatalities", "fatality", "vehicle-miles", "associated", "rates", "highway", "functional", "system"])
+
+    },
+    { # 10 nts
+        "name": "bts_nts_annual_wasted_fuel_due_to_congestion_1982_to_2024",
+        "description": "NTS Annual Wasted Fuel Due to Congestion 1982 to 2024 data",
+        "source_url": "https://www.bts.gov/topics/national-transportation-statistics",
+        "refresh_cadence": "monthly",
+        "license": "Public domain", # All files are public
+        "keywords": expand_years(["1982", "2024", "bts", "nts", "transportation", "statistics", "annual", "wasted", "waste", "fuel", "congestion"])
 
     },
     {

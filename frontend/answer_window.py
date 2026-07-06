@@ -76,9 +76,9 @@ class AnswerWindow(tk.Frame):
             hicon = get_extension_icon(f".{self.extension.lower()}")
             icon = hicon_to_image(hicon)
             
-            icon.save("icon.png")
+            icon.save(".\Images\icon.png")
 
-            self.icon = ImageTk.PhotoImage(Image.open("icon.png").resize((32, 32)))
+            self.icon = ImageTk.PhotoImage(Image.open(".\Images\icon.png").resize((32, 32)))
             
             
             
