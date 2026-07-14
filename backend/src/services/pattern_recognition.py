@@ -56,6 +56,7 @@ def _score_datasets(candidates, q: ParsedQuery) -> int | None:
     for ds_id, name, keywords in candidates:
         score = 0
         if q.dataset_hint in TEMPORAL_VALUE_KEYWORDS:
+            
             for kw in q.keywords:
                 if kw not in TEMPORAL_VALUE_KEYWORDS:
                     q.dataset_hint = kw

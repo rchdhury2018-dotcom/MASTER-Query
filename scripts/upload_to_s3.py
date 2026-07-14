@@ -29,3 +29,4 @@ for path in DATA_SEEDS.rglob("*"): # Recursively finds all paths to files
         uploaded += 1
  
 print(f"\nDone. Uploaded {uploaded} files to s3://{BUCKET}/")
+

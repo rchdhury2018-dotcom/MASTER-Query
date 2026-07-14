@@ -54,7 +54,7 @@ def expand_months(keywords):
 DATASETS = [
     {
         "name": "bts_nts_fatalities_by_mode_1960_to_2025",
-        "description": "NTS Transportation Fatalities by mode of transport",
+        "description": "BTS National Transportation Statistics(NTS) Transportation Fatalities by Mode (1960–2025)",
         "source_url": "https://www.bts.gov/topics/national-transportation-statistics",
         "refresh_cadence": "monthly",
         "license": "Public domain", # All files are public
@@ -63,43 +63,43 @@ DATASETS = [
     },
     {
         "name": "bts_nts_us_oil_gas_pipeline_mileage_1960_to_2025",
-        "description": "NTS U.S. Oil and Gas Pipeline Mileage 1960 to 2025",
+        "description": "BTS National Transportation Statistics(NTS) U.S. Oil and Gas Pipeline Mileage (1960-2025) data",
         "source_url": "https://www.bts.gov/topics/national-transportation-statistics",
         "refresh_cadence": "monthly",
         "license": "Public domain", # All files are public
-        "keywords": expand_years(["1960", "2025", "bts", "national", "transportation", "mileage", "nts", "statistics", "pipeline", "gas", "oil", "us"])
+        "keywords": expand_years(["1960", "2025", "bts", "national", "transportation", "mileage", "nts", "statistics", "pipeline", "gas", "oil", "us", "u.s.", "united", "states"])
 
     },
     {
         "name": "bts_nts_us_air_carrier_ga_fleet_1965_to_2025",
-        "description": "NTS Air Carrier and General Aviation Fleet 1960 to 2025 data",
+        "description": "BTS National Transportation Statistics(NTS) U.S. Air Carrier and General Aviation Fleet (1960-2025) data",
         "source_url": "https://www.bts.gov/topics/national-transportation-statistics",
         "refresh_cadence": "monthly",
         "license": "Public domain", # All files are public
-        "keywords": expand_years(["1965", "2025", "bts", "national", "us", "nts", "transportation", "statistics", "air", "carrier", "general", "aviation", "fleet"])
+        "keywords": expand_years(["1965", "2025", "bts", "national", "us", "u.s.", "united", "states", "nts", "transportation", "statistics", "air", "carrier", "general", "aviation", "fleet"])
 
     },
     {
         "name": "bts_nts_highway_noise_barrier_construction_1963_to_2025",
-        "description": "NTS Highway Noise Barrier Construction 1963 to 2025 data",
+        "description": "BTS National Transportation Statistics(NTS) U.S. Highway Noise Barrier Construction Statistics (1963–2025) data",
         "source_url": "https://www.bts.gov/topics/national-transportation-statistics",
         "refresh_cadence": "monthly",
         "license": "Public domain", # All files are public
-        "keywords": expand_years(["1963", "2025", "us", "bts", "national", "highway", "nts", "transportation", "statistics", "noise", "barrier", "construction"])
+        "keywords": expand_years(["1963", "2025", "us", "u.s.", "united", "states", "bts", "national", "highway", "nts", "transportation", "statistics", "noise", "barrier", "construction"])
 
     },
     {
         "name": "bts_nts_us_co2_energy_sector_1975_to_2025",
-        "description": "NTS U.S. Carbon Dioxide Emissions from Energy Use by Sector",
+        "description": "BTS National Transportation Statistics (NTS) U.S. Carbon Dioxide Emissions from Energy Use by Sector from (1975-2025) data",
         "source_url": "https://www.bts.gov/topics/national-transportation-statistics",
         "refresh_cadence": "monthly",
         "license": "Public domain", # All files are public
-        "keywords": expand_years(["1975", "2025", "us", "bts", "national", "carbon", "nts", "transportation", "statistics", "dioxide", "co2", "energy", "emissions", "sector"])
+        "keywords": expand_years(["1975", "2025", "us", "u.s.", "united", "states", "bts", "national", "carbon", "nts", "transportation", "statistics", "dioxide", "co2", "energy", "emissions", "sector"])
 
     },
     {
         "name": "bts_nts_certificated_air_carrier_fuel_consumption_travel_1960_to_2025",
-        "description": "NTS Certificated Air Carrier Fuel Consumption and Travel 1960 to 2025 data",
+        "description": "BTS National Transportation Statistics (NTS) Certificated Air Carrier Fuel Consumption and Travel from (1960-2025) data",
         "source_url": "https://www.bts.gov/topics/national-transportation-statistics",
         "refresh_cadence": "monthly",
         "license": "Public domain", # All files are public
@@ -108,7 +108,7 @@ DATASETS = [
     },
     {
         "name": "bts_nts_motor_vehicle_safety_1960_to_2025",
-        "description": "NTS Certificated Air Carrier Fuel Consumption and Travel 1960 to 2025 data",
+        "description": "BTS National Transportation Statistics (NTS) Motor Vehicle Safety and Fatality Data (1960–2025)",
         "source_url": "https://www.bts.gov/topics/national-transportation-statistics",
         "refresh_cadence": "monthly",
         "license": "Public domain", # All files are public
@@ -117,7 +117,7 @@ DATASETS = [
     },
     {
         "name": "bts_nts_motor_vehicle_fatalities_vmt_rates_by_highway_functional_system",
-        "description": "NTS Motor Vehicle Fatalities, Vehicle-Miles, and Associated Rates by Highway Functional System data",
+        "description": "BTS National Transportation Statistics (NTS) Motor Vehicle Fatalities, Vehicle-Miles, and Associated Rates by Highway Functional System (1980-2024) data",
         "source_url": "https://www.bts.gov/topics/national-transportation-statistics",
         "refresh_cadence": "monthly",
         "license": "Public domain", # All files are public
@@ -126,7 +126,7 @@ DATASETS = [
     },
     { # 10 nts
         "name": "bts_nts_annual_wasted_fuel_due_to_congestion_1982_to_2024",
-        "description": "NTS Annual Wasted Fuel Due to Congestion 1982 to 2024 data",
+        "description": "BTS National Transportation Statistics (NTS) Annual Wasted Fuel Due to Congestion (1982-2024) data",
         "source_url": "https://www.bts.gov/topics/national-transportation-statistics",
         "refresh_cadence": "monthly",
         "license": "Public domain", # All files are public
@@ -135,197 +135,481 @@ DATASETS = [
     },
     {
         "name": "bts_latch_2017_transferability_statistics",
-        "description": "2017 Local Area Transportation Characteristics for Households statistics",
+        "description": "BTS National Household Travel Survey (NHTS): 2017 Local Area Transportation Characteristics by Household (LATCH) statistics",
         "source_url": "https://www.bts.gov/latch/latch-data",
         "refresh_cadence": "static",
         "license": "Public domain", # All files are public
-        "keywords": ["bts", "local", "area", "transportation", "home", "latch", "household", "characteristics", "2017", "local area transportation characteristics for households"]
+        "keywords": ["bts", "local", "area", "transportation", "home", "latch", "household", "characteristics", "2017", "nhts", "national", "household", "travel", "survey", "statistics"]
 
     },
     {
         "name": "bts_nhts_2022_dataset_hhv2pub",
-        "description": "2022 National Household Travel data Version 2",
+        "description": "BTS National Household Travel Survey (NHTS): 2022 Public Data (HHV2PUB Version 2)",
         "source_url": "https://nhts.ornl.gov/downloads",
         "refresh_cadence": "static",
         "license": "Public domain",
-        "keywords": ["national", "household travel", "version 2", "hhv2pub", "public", "2022", "survey", "nhts", "national household travel survey"]
+        "keywords": ["national", "household", "travel", "version", "2", "hhv2pub", "public", "2022", "survey", "nhts", "survey"]
     },
     {
         "name": "bts_ntd_2026_complete_monthly_ridership",
-        "description": "2026 Monthly Ridership Time Series data",
+        "description": "BTS National Transit Database (NTD): Complete Monthly Ridership Data (2026)",
         "source_url": "https://www.transit.dot.gov/ntd/ntd-data",
         "refresh_cadence": "annual",
         "license": "Public domain",
-        "keywords": ["2026", "monthly", "complete", "ridership", "ntd", "national transit", "complete monthly ridership"]
+        "keywords": ["2026", "monthly", "complete", "ridership", "ntd", "national transit", "complete monthly ridership", "bts"]
     },
     {
         "name": "bts_nhtsa_fars_2024_national_acc",
-        "description": "2024 National NHTSA ACC Fatality Analysis Report",
+        "description": "BTS NHTSA Fatality Analysis Reporting System (FARS): 2024 Adaptive Cruise Control (ACC) Fatality Data",
         "source_url": "https://www.nhtsa.gov/file-downloads?p=nhtsa/downloads/FARS/2024/National/",
         "refresh_cadence": "annual",
         "license": "Public domain",
-        "keywords": ["2024", "far", "fatality", "fatalities", "nhtsa", "acc", "adaptive", "cruise", "control", "national", "fatality", "analysis", "reporting", "national", "highway", "traffic", "safety", "administration"]
+        "keywords": ["2024", "fars", "fatality", "fatalities", "nhtsa", "acc", "adaptive", "cruise", "control", "national", "fatality", "analysis", "reporting", "national", "highway", "traffic", "safety", "administration", "bts"]
     },
     {
         "name": "bts_commute_2016_to_2020_acs_to_work_table_1",
-        "description": "2016-2020 U.S. and Puerto Rico commute to work data",
+        "description": "BTS American Community Survey (ACS): Commute to Work Table 1, United States and Puerto Rico (2016–2020)",
         "source_url": "https://www.census.gov/topics/employment/commuting/data/tables.html",
         "refresh_cadence": "annual",
         "license": "Public domain",
-        "keywords": expand_years(["2016", "2020", "2016-2020", "acs", "commute", "U.S.", "Puerto Rico", "table 1", "1st table", "first"])
+        "keywords": expand_years(["2016", "2020", "2016-2020", "acs", "american", "community", "service", "commute", "bts", "us", "united", "states", "u.s.", "Puerto Rico", "table 1", "1st table", "first"])
     },
     {
         "name": "bts_phmsa_mile_and_facility_data_ungs_2025",
-        "description": "2025 PHMSA Underground Natural Gas data",
+        "description": "BTS Pipeline and Hazardous Materials Safety Administration (PHMSA): Underground Natural Gas Storage (UNGS) Data (2025)",
         "source_url": "https://www.phmsa.dot.gov/data-and-statistics/pipeline/gas-distribution-gas-gathering-gas-transmission-hazardous-liquids",
         "refresh_cadence": "annual",
         "license": "Public domain",
-        "keywords": ["2025", "underground", "natural gas", "ungs", "gas", "phmsa", "pipeline", "and", "hazardous", "materials", "safety", "administration"]
+        "keywords": ["bts", "2025", "underground", "natural", "gas", "ungs", "gas", "phmsa", "pipeline", "and", "hazardous", "materials", "safety", "administration"]
     },
     {
-        "name": "bts_afdc_alabama_ev",
-        "description": "2017-Present PHMSA Underground Natural Gas data",
+        "name": "bts_afdc_us_ev_stations_2026",
+        "description": "BTS Alternative Fuels Data Center (AFDC): Electric Vehicle Charging Stations, United States (2026)",
         "source_url": "https://afdc.energy.gov/corridors",
         "refresh_cadence": "near-real-time",
         "license": "Public domain",
-        "keywords": ["alabama", "ev", "electric", "electrical", "vehicle", "afdc", "alternative", "fuel"]
+        "keywords": ["bts", "2026", "us", "u.s.", "united", "states", "ev", "electric", "electrical", "vehicle", "afdc", "alternative", "fuel", "stations", "station"]
     },
     {
-        "name": "bts_tsi",
-        "description": "VTS Transportation Services Index (passenger and freight information)",
+        "name": "bts_afdc_us_hydrogen_vehicle_stations_2026",
+        "description": "BTS Alternative Fuels Data Center (AFDC): Hydrogen Vehicle Fueling Stations, United States (2026)",
+        "source_url": "https://afdc.energy.gov/corridors",
+        "refresh_cadence": "near-real-time",
+        "license": "Public domain",
+        "keywords": ["bts", "2026", "us", "u.s.", "united", "states", "hydrogen", "vehicle", "afdc", "alternative", "fuel", "stations", "station"]
+    },
+    {
+        "name": "bts_afdc_us_propane_vehicle_stations_2026",
+        "description": "BTS Alternative Fuels Data Center (AFDC): Propane Vehicle Fueling Stations, United States (2026)",
+        "source_url": "https://afdc.energy.gov/corridors",
+        "refresh_cadence": "near-real-time",
+        "license": "Public domain",
+        "keywords": ["bts", "2026", "us", "u.s.", "united", "states", "propane", "liquefied", "petroleum", "vehicle", "afdc", "alternative", "fuel", "stations", "station"]
+    },
+    {
+        "name": "bts_afdc_us_cng_vehicle_stations_2026",
+        "description": "BTS Alternative Fuels Data Center (AFDC): Compressed Natural Gas (CNG) Vehicle Fueling Stations, United States (2026)",
+        "source_url": "https://afdc.energy.gov/corridors",
+        "refresh_cadence": "near-real-time",
+        "license": "Public domain",
+        "keywords": ["bts", "2026", "us", "u.s.", "united", "states", "cng", "compressed", "natural", "gas", "vehicle", "afdc", "alternative", "fuel", "stations", "station"]
+    },
+    {
+        "name": "bts_afdc_us_lng_vehicle_stations_2026",
+        "description": "BTS Alternative Fuels Data Center (AFDC): Liquefied Natural Gas (LNG) Vehicle Fueling Stations, United States (2026)",
+        "source_url": "https://afdc.energy.gov/corridors",
+        "refresh_cadence": "near-real-time",
+        "license": "Public domain",
+        "keywords": ["2026", "us", "u.s.", "united", "states", "lng", "liquefied", "natural", "gas", "vehicle", "afdc", "alternative", "fuel", "stations", "station"]
+    },
+    {
+        "name": "bts_tsi_2000_to_2026",
+        "description": "BTS Transportation Services Index (TSI): Freight and Passenger Transportation Volume (2000–2026)",
         "source_url": "https://data.bts.gov/Research-and-Statistics/Transportation-Services-Index-and-Seasonally-Adjus/bw6n-ddqk/data_preview",
         "refresh_cadence": "monthly",
         "license": "Public domain",
-        "keywords": expand_years(["2000", "2026","bts", "tsi", "freight", "passenger", "volume", "transportation", "services", "index"])
+        "keywords": expand_years(["2000", "2026", "bts", "tsi", "freight", "passenger", "volume", "transportation", "services", "index"])
     },
     {
         "name": "bts_nhtsa_fars_api_list_2014_to_2015",
-        "description": "VTS Transportation Services Index (passenger and freight information)",
+        "description": "BTS NHTSA Fatality Analysis Reporting System (FARS): API Crash List Data (2014–2015)",
         "source_url": "https://crashviewer.nhtsa.dot.gov/crashviewer/crashapi",
         "refresh_cadence": "annual",
         "license": "Public domain",
-        "keywords": ["2014", "2015", "2014-2015", "api", "far", "nhtsa", "national", "fatality", "fatalities", "analysis", "reporting", "highway", "traffic", "safety", "administration", "crash", "list", "crash", "list"]
+        "keywords": ["bts", "2014", "2015", "2014-2015", "api", "fars", "nhtsa", "national", "fatality", "fatalities", "analysis", "reporting", "highway", "traffic", "safety", "administration", "crash", "list"]
     },
     {
         "name": "bts_commute_2011_to_2015_acs_to_work_table_1",
-        "description": "2011-2015 U.S. and Puerto Rico commute to work data",
+        "description": "BTS American Community Survey (ACS): Commute to Work Table 1, United States and Puerto Rico (2011–2015)",
         "source_url": "https://www.census.gov/topics/employment/commuting/guidance/flows.html",
         "refresh_cadence": "annual",
         "license": "Public domain",
-        "keywords": expand_years(["2011", "2015", "2011-2015", "acs", "commute", "u.s.", "puerto", "rico", "table", "1", "1st", "first"])
+        "keywords": expand_years(["2011", "2015", "2011-2015", "american", "community", "survey", "acs", "commute", "u.s.", "puerto", "rico", "table", "1", "1st", "first", "united", "states"])
     },
     {
-        "name": "bts_fta_fred_public_transit_ridership_unlinked_passenger_trips",
-        "description": "FTA/FRED public transit ridership data",
+        "name": "bts_fta_fred_public_transit_ridership_unlinked_passenger_trips_2000_to_2026",
+        "description": "BTS FRED FTA Federal Reserve Economic Data: Public Transit Unlinked Passenger Trips and Ridership (2000–2026)",
         "source_url": "https://fred.stlouisfed.org/series/TRANSIT",
         "refresh_cadence": "monthly",
         "license": "Public domain",
-        "keywords": ["fred", "fta", "federal", "reserve", "economic", "data", "unlinked", "passenger", "trips", "public", "transit", "ridership"]
+        "keywords": expand_years(["bts", "2000", "2026", "fred", "fta", "federal", "reserve", "economic", "data", "unlinked", "passenger", "trips", "public", "transit", "ridership"])
     },
     {
-        "name": "bts_freight_indicators_supply_chain_trucking_rail_monthly",
-        "description": "BTS Supply Chain and Freight Indicators data",
+        "name": "bts_freight_indicators_supply_chain_trucking_rail_monthly_2017_to_2026",
+        "description": "BTS Freight Indicators: Supply Chain Trucking and Rail Activity (Monthly, 2017–2026)",
         "source_url": "https://data.bts.gov/Research-and-Statistics/Supply-Chain-and-Freight-Indicators/y5ut-ibwt/data_preview",
         "refresh_cadence": "monthly",
         "license": "Public domain",
-        "keywords": ["bts", "freight", "indicator", "supply", "chain", "trucking", "rail", "monthly"]
+        "keywords": expand_years(["bts", "freight", "indicator", "supply", "chain", "trucking", "rail", "activity", "monthly", "2017", "2026"])
     },
     {
-        "name": "faa_data_gov_ntad_aviation_facilities",
-        "description": "NTAD Aviation Facility data",
+        "name": "faa_data_gov_ntad_aviation_facilities_2026",
+        "description": "National Transportation Atlas Database (NTAD): FAA Aviation Facilities Data (2026)",
         "source_url": "https://catalog.data.gov/dataset/aviation-facilities?from_hint=eyJxIjoiRkFBIE5hdGlvbmFsIiwic29ydCI6InJlbGV2YW5jZSJ9",
         "refresh_cadence": "mixed",
         "license": "Public domain",
-        "keywords": ["gov", "ntad", "faa", "aviation", "facilities", "national", "transportation", "atlas", "database"]
+        "keywords": ["gov", "ntad", "faa", "aviation", "facilities", "national", "transportation", "atlas", "database", "2026"]
     },
     {
-        "name": "dfw_airport_dallas_passenger_stats_may_2026_monthly",
-        "description": "NTAD Aviation Facility data",
-        "source_url": "https://catalog.data.gov/dataset/aviation-facilities?from_hint=eyJxIjoiRkFBIE5hdGlvbmFsIiwic29ydCI6InJlbGV2YW5jZSJ9",
+        "name": "faa_dfw_airport_dallas_passenger_stats_may_2026_monthly",
+        "description": "FAA Dallas Fort Worth International Airport (DFW): Passenger Data (May 2026)",
+        "source_url": "https://www.dfwairport.com/business/about/stats/",
         "refresh_cadence": "mixed",
         "license": "Public domain",
-        "keywords": ["dfw", "dallas", "fort", "worth", "international", "airport", "passenger", "may", "2026"]
+        "keywords": ["faa", "dfw", "dallas", "fort", "worth", "international", "airport", "passenger", "may", "2026"]
     },
     {
         "name": "faa_airport_capacity_profiles_national_static_2014",
-        "description": "2014 FAA Airport Capacity Profiles data",
-        "source_url": "https://www.dfwairport.com/business/about/stats/",
+        "description": "FAA Airport Capacity Profiles: National Static Data (July 2014)",
+        "source_url": "https://www.faa.gov/airports/planning_capacity/profiles",
         "refresh_cadence": "annual",
         "license": "Public domain",
         "keywords": ["faa", "airport", "capacity", "profiles", "national", "static", "july", "2014"]
     },
     {
         "name": "fra_stb_rail_service_carrier_data_weekly_national_2017_2026",
-        "description": "STB Class 1 Rail Carrier Weekly data",
+        "description": "FRA Surface Transportation Board (STB): Weekly Class I Rail Carrier Service Data (2017–2026)",
         "source_url": "https://www.stb.gov/reports-data/rail-service-data/",
         "refresh_cadence": "near-real-time",
         "license": "Public domain",
-        "keywords": expand_years(["stb", "surface", "transportation", "board", "rail", "service", "carrier", "weekly", "national", "class", "1", "i", "roads", "2017", "2026"])
+        "keywords": expand_years(["fra", "stb", "surface", "transportation", "board", "rail", "service", "carrier", "weekly", "national", "class", "1", "i", "roads", "2017", "2026"])
     },
     {
         "name": "fra_rail_equipment_accident_incident_form_54_data",
-        "description": "FRA Rail Equipment Accident/Incident Data (Form 54) data",
+        "description": "FRA Railroad Equipment Accident and Incident Data (Form 54)",
         "source_url": "https://data.transportation.gov/Railroads/Rail-Equipment-Accident-Incident-Data-Form-54-/85tf-25kj/data_preview",
         "refresh_cadence": "monthly",
         "license": "Public domain",
-        "keywords": ["fra", "federal", "railroad", "administration", "rail", "accident", "incident", "form", "54"]
+        "keywords": ["fra", "federal", "railroad", "administration", "rail", "equipment", "accident", "incident", "form", "54"]
     },
     {
-        "name": "fry_ferry_golden_gate_ferry_schedule",
-        "description": "FRY Ferry Golden Gate schedule document",
+        "name": "fry_ferry_golden_gate_ferry_schedule_to_from_san_francisco",
+        "description": "FRY Golden Gate Ferry schedules, San Francisco ferry routes, Sausalito ferry, Larkspur ferry, Tiburon ferry, Angel Island ferry, Bay Area ferry transportation",
         "source_url": "https://www.goldengate.org/ferry/route-schedule/sausalito-san-francisco/?backurl=%2Fferry%2Fschedules-maps%2F",
         "refresh_cadence": "monthly",
         "license": "Public domain",
-        "keywords": ["fry", "ferry", "golden", "gate", "schedule", "sausalito", "san francisco", "angel island", "larkspur", "tiburon"]
+        "keywords": ["fry", "ferry", "golden", "gate", "schedule", "sausalito", "san francisco", "angel", "island", "larkspur", "tiburon"]
     },
     {
         "name": "fry_mbta_charleston_ferry_weekday_schedule",
-        "description": "MBTA Charleston Ferry Schedule document",
+        "description": "MBTA ferry schedules, Massachusetts Bay Transportation Authority, Boston Harbor ferry, Charlestown ferry, Long Wharf ferry, weekday ferry service, ferry transportation",
         "source_url": "https://www.mbta.com/schedules/Boat-F4/timetable",
         "refresh_cadence": "monthly",
         "license": "Public domain",
-        "keywords": ["fry", "mbta", "massachusetts", "bay", "transportation", "authority", "ferry", "charleston", "schedule", "weekday", "long wharf"]
+        "keywords": ["fry", "mbta", "massachusetts", "bay", "transportation", "authority", "ferry", "charleston", "schedule", "weekday", "long", "wharf"]
     },
     {
-        "name": "fry_steamship_authority_schedule_june_to_september_woods_hole_and_marthas_vineyard",
-        "description": "Ferry Steamship Authority Martha's Vineyard Ferry Schedule from June to September",
+        "name": "fry_steamship_schedule_june_to_sept_woods_hole_to_marthas_vineyard",
+        "description": "FRY Travel between Woods Hole and Martha's Vineyard, Steamship Authority ferry schedules, Woods Hole ferry, Martha's Vineyard ferry, ferry service, June–September 2026",
         "source_url": "https://www.steamshipauthority.com/schedules",
         "refresh_cadence": "seasonal",
         "license": "Public domain",
-        "keywords": expand_months(["fry", "steamship", "authority", "woods hole", "martha's vineyard", "ferry", "schedule", "june", "september", "2026"])
+        "keywords": expand_months(["fry", "steamship", "authority", "woods", "hole", "martha's", "vineyard", "ferry", "schedule", "june", "september", "2026"])
     },
-    {
+    { 
         "name": "fry_bts_ncfo_operator_us_national_2024",
-        "description": "Ferry BTS NCFO U.S. National 2024 Operator data",
+        "description": "BTS National Census of Ferry Operators (NCFO), U.S. ferry operators, United States ferry services, ferry census data, 2024",
         "source_url": "https://www.bts.gov/NCFO",
         "refresh_cadence": "biennial",
         "license": "Public domain",
-        "keywords": ["fry", "bts", "ncfo", "national", "census", "ferry", "operators", "us", "2024"]
+        "keywords": ["fry", "bts", "ncfo", "national", "census", "ferry", "operator", "us", "u.s.", "united", "states", "2024"]
     },
     {
         "name": "fry_marad_vessel_us_flagged_fleet_list_january_2026",
-        "description": "Ferry MARAD U.S. Flagged Fleet January 2026 data",
+        "description": "MARAD U.S.-flag vessel fleet, U.S. Maritime Administration, United States flagged vessels, vessel fleet list, maritime transportation, January 2026",
         "source_url": "https://www.maritime.dot.gov/data-reports/us-flag-fleet-CY-2026",
         "refresh_cadence": "quarterly",
         "license": "Public domain",
-        "keywords": ["fry", "marad", "us", "maritime", "administration", "vessel", "fleet", "flagged", "january", "list", "2026"]
+        "keywords": ["fry", "marad", "us", "u.s.", "united", "states", "maritime", "administration", "vessel", "fleet", "flagged", "january", "list", "2026"]
     },
     {
         "name": "fry_usace_wcsc_wtlus_consolidated_report_2023",
-        "description": "Ferry USACE WCSC WTLUS Vessel Consolidated 2023 Report",
+        "description": "FRY USACE Waterborne Transportation Lines of the United States (WTLUS) 2023 consolidated report, vessel data, vessel companies, vessel characteristics, U.S. waterborne transportation statistics",
         "source_url": "https://www.iwr.usace.army.mil/About/Technical-Centers/WCSC-Waterborne-Commerce-Statistics-Center/WCSC-Vessel-Characteristics/",
         "refresh_cadence": "annual",
         "license": "Public domain",
-        "keywords": ["fry", "usace", "wcsc", "wtlus", "us", "army", "corps", "engineers", "waterborne", "commerce", "statistics", "center", "vessel", "transportation", "lines", "consolidated", "report", "2023"]
+        "keywords": ["fry", "usace", "wtlus", "waterborne", "transportation", "lines", "united", "states", "army", "corps", "engineers", "vessel", "data", "companies", "characteristics", "maritime", "commerce", "statistics", "report", "2023"]
     },
-    {
-        "name": "fry_bts_transit_safety_incidents_us_national",
-        "description": "Ferry BTS Transit Safety data by Mode for all Reported Incidents",
+    { # Start here
+        "name": "fry_bts_transit_safety_incidents_us_national_1990_to_2024",
+        "description": "FRY BTS transit safety mode incidents reported, U.S. (1990–2024)",
         "source_url": "https://www.bts.gov/content/transit-safety-data-modea-all-reported-incidentsb",
         "refresh_cadence": "annual",
         "license": "Public domain",
-        "keywords": ["fry", "bts", "transit", "safety", "mode", "us", "incidents", "reported", "1990", "2024"]
+        "keywords": expand_years(["fry", "bts", "transit", "safety", "mode", "us", "u.s.", "united", "states", "incidents", "reported", "1990", "2024"])
     },
+    {
+        "name": "faa_kaggle_us_dot_2015_flight_delays_cancellations",
+        "description": "Kaggle U.S. national flights: departure times and delays (2015)",
+        "source_url": "https://www.kaggle.com/datasets/usdot/flight-delays/data",
+        "refresh_cadence": "static",
+        "license": "Public domain",
+        "keywords": ["national", "us", "u.s.", "united", "states", "faa", "2015", "flights", "kaggle", "time", "departure", "delays", "dot", "department", "transportation", "airport", "origin", "tail", "number", "cancellations"]
+    },
+    { # Start here
+        "name": "faa_kaggle_national_2019_to_2023_flights_delays_cancellations",
+        "description": "Kaggle: 2015 U.S. flights with departure time, delays, and cancellations",
+        "source_url": "https://www.kaggle.com/datasets/patrickzel/flight-delay-and-cancellation-dataset-2019-2023?select=flights_sample_3m.csv",
+        "refresh_cadence": "static",
+        "license": "Public domain",
+        "keywords": expand_years(["national", "us", "u.s.", "united", "states", "faa", "2019", "2023", "flights", "kaggle", "time", "departure", "delays", "airport", "origin", "tail", "number", "cancellations"])
+    },
+    {
+        "name": "faa_kaggle_2019_flights_delays_weather",
+        "description": "Kaggle FAA flights: departure time and weather delays (2019)",
+        "source_url": "https://www.kaggle.com/datasets/threnjen/2019-airline-delays-and-cancellations",
+        "refresh_cadence": "static",
+        "license": "Public domain",
+        "keywords": ["faa", "2019", "flights", "kaggle", "time", "departure", "delays", "airport", "carrier", "name", "weather"]
+    },
+    {
+        "name": "faa_panynj_airport_jfk_lga_ewr_traffic_data",
+        "description": "FAA PANYNJ airport traffic: JFK, LGA, EWR, SWF (2000–2026)",
+        "source_url": "https://www.panynj.gov/airports/en/statistics-general-info.html",
+        "refresh_cadence": "monthly",
+        "license": "Public domain",
+        "keywords": expand_years(["faa", "panynj", "2000", "2026", "airport", "traffic", "jfk", "lga", "ewr", "swfs", "port", "authority", "new", "york", "jersey"])
+    },
+    {
+        "name": "trn_fta_cost_database_sept_2024",
+        "description": "FTA Transit Resource Network (TRN) transit cost database (September 2024)",
+        "source_url": "https://www.transit.dot.gov/capital-cost-database",
+        "refresh_cadence": "annual",
+        "license": "Public domain",
+        "keywords": ["trn", "transit", "2024", "fta", "cost", "database", "september", "sept", "resource", "network"]
+    },
+    {
+        "name": "fra_gtfs_static_schedule_trips",
+        "description": "FRA General Transit Feed Specification (GTFS) Static Schedule Trips data",
+        "source_url": "https://metra.com/developers",
+        "refresh_cadence": "real-time",
+        "license": "Public domain",
+        "keywords": ["fra", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "trips"]
+    },
+    {
+        "name": "fra_gtfs_static_schedule_routes",
+        "description": "FRA General Transit Feed Specification (GTFS) Static Schedule Routes data",
+        "source_url": "https://metra.com/developers",
+        "refresh_cadence": "real-time",
+        "license": "Public domain",
+        "keywords": ["fra", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "routes"]
+    },
+    {
+        "name": "fra_gtfs_static_schedule_shapes",
+        "description": "FRA General Transit Feed Specification (GTFS) Static Schedule Shapes data",
+        "source_url": "https://metra.com/developers",
+        "refresh_cadence": "real-time",
+        "license": "Public domain",
+        "keywords": ["fra", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "shapes"]
+    },
+    {
+        "name": "fra_gtfs_static_schedule_stops",
+        "description": "FRA General Transit Feed Specification (GTFS) Static Schedule Stops data",
+        "source_url": "https://metra.com/developers",
+        "refresh_cadence": "real-time",
+        "license": "Public domain",
+        "keywords": ["fra", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "stops"]
+    },
+    {
+        "name": "fra_gtfs_static_schedule_stop_times",
+        "description": "FRA General Transit Feed Specification (GTFS) Static Schedule Stop Times data",
+        "source_url": "https://metra.com/developers",
+        "refresh_cadence": "real-time",
+        "license": "Public domain",
+        "keywords": ["fra", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "stop", "times"]
+    },
+    {
+        "name": "fra_gtfs_static_schedule_fare_rules",
+        "description": "FRA General Transit Feed Specification (GTFS) Static Schedule Fare Rules data",
+        "source_url": "https://metra.com/developers",
+        "refresh_cadence": "real-time",
+        "license": "Public domain",
+        "keywords": ["fra", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "fare", "rules"]
+    },
+    {
+        "name": "fra_gtfs_static_schedule_fare_attributes",
+        "description": "FRA General Transit Feed Specification (GTFS) Static Schedule Fare Attributes data",
+        "source_url": "https://metra.com/developers",
+        "refresh_cadence": "real-time",
+        "license": "Public domain",
+        "keywords": ["fra", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "fare", "attributes"]
+    },
+    {
+        "name": "fra_gtfs_static_schedule_calendar_dates",
+        "description": "FRA General Transit Feed Specification (GTFS) Static Schedule Calendar Dates data",
+        "source_url": "https://metra.com/developers",
+        "refresh_cadence": "real-time",
+        "license": "Public domain",
+        "keywords": ["fra", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "calendar", "dates"]
+    },
+    {
+        "name": "fra_gtfs_static_schedule_calendar",
+        "description": "FRA General Transit Feed Specification (GTFS) Static Schedule Calendar data",
+        "source_url": "https://metra.com/developers",
+        "refresh_cadence": "real-time",
+        "license": "Public domain",
+        "keywords": ["fra", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "calendar"]
+    },
+    {
+        "name": "fra_gtfs_static_schedule_agency",
+        "description": "FRA General Transit Feed Specification (GTFS) Static Schedule Agency data",
+        "source_url": "https://metra.com/developers",
+        "refresh_cadence": "real-time",
+        "license": "Public domain",
+        "keywords": ["fra", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "agency"]
+    },
+    {
+        "name": "bts_amtrak_otp_trends_delay_causes_national_annual_report",
+        "description": "BTS Amtrak On-Time Performance Trends and Hours of Delay by Cause (1980–2024)",
+        "source_url": "https://www.bts.gov/content/amtrak-time-performance-trends-and-hours-delay-cause",
+        "refresh_cadence": "annual",
+        "license": "Public domain",
+        "keywords": expand_years(["1980", "2024", "1980-2024", "fra", "bts", "on", "time", "performance", "amtrak", "national", "trends", "delay", "otp", "annual", "report", "cause"])
+    },
+    {
+        "name": "fra_enforcement_annual_report_national_2021",
+        "description": "Federal Railroad Administration: Fiscal Year 2021 Enforcement Report",
+        "source_url": "https://railroads.dot.gov/sites/fra.dot.gov/files/2022-05/FY21%20Annual%20Enforcement%20Report.pdf",
+        "refresh_cadence": "annual",
+        "license": "Public domain",
+        "keywords": ["2021", "federal", "railroad", "administration", "fra", "enforcement", "safety", "civil", "penalties", "national", "annual", "report"]
+    },
+    {
+        "name": "fra_state_rail_plans_national_2016_alaska",
+        "description": "Federal Railroad Administration: Alaska Fiscal Year 2021 Enforcement Report",
+        "source_url": "https://railroads.dot.gov/rail-network-development/planning/systems-planning/inventory-state-rail-plans",
+        "refresh_cadence": "quarterly",
+        "license": "Public domain",
+        "keywords": ["2016", "federal", "railroad", "administration", "fra", "state", "rail", "plan", "national", "alaska"]
+    },
+    {
+        "name": "fra_state_rail_plans_national_2014_alabama",
+        "description": "Federal Railroad Administration: Alabama Rail Plan Summary (2014)",
+        "source_url": "https://railroads.dot.gov/rail-network-development/planning/systems-planning/inventory-state-rail-plans",
+        "refresh_cadence": "quarterly",
+        "license": "Public domain",
+        "keywords": ["2014", "federal", "railroad", "administration", "fra", "state", "rail", "plan", "national", "alabama"]
+    },
+    {
+        "name": "fra_state_rail_plans_national_2017_dc",
+        "description": "FRA 2017 state rail plan: District of Columbia",
+        "source_url": "https://railroads.dot.gov/rail-network-development/planning/systems-planning/inventory-state-rail-plans",
+        "refresh_cadence": "quarterly",
+        "license": "Public domain",
+        "keywords": ["2017", "federal", "railroad", "administration", "fra", "state", "rail", "plan", "national", "dc", "district", "columbia"]
+    },
+    {
+        "name": "fra_hrgc_incidents_inventory_trespasser_summary_2021_to_2026",
+        "description": "Federal Railroad Administration: HRGC Inventory and Trespasser High-Level Summary (2021-2026)",
+        "source_url": "https://data.transportation.gov/stories/s/Highway-Rail-Incidents-Inventory-and-Trespasser-Hi/eqb9-f3e5/",
+        "refresh_cadence": "monthly",
+        "license": "Public domain",
+        "keywords": expand_years(["2021", "2026", "federal", "railroad", "administration", "fra", "hrgc", "highway", "rail", "grade", "crossing", "incidents", "trespasser", "inventory", "high-level", "summary"])
+    },
+    {
+        "name": "fra_hrgc_incidents_fatalities_injuries_2022_to_2026",
+        "description": "Federal Railroad Administration: HRGC Incidents, Fatalities and Injuries (2022-2026)",
+        "source_url": "https://data.transportation.gov/stories/s/Highway-Rail-Incidents-Inventory-and-Trespasser-Hi/eqb9-f3e5/",
+        "refresh_cadence": "monthly",
+        "license": "Public domain",
+        "keywords": expand_years(["2022", "2026", "federal", "railroad", "administration", "fra", "hrgc", "highway", "rail", "grade", "crossing", "incidents", "fatalities", "injuries"])
+    },
+    {
+        "name": "fra_hrgc_incidents_map_2026",
+        "description": "Federal Railroad Administration: HRGC Incidents Map (2026)",
+        "source_url": "https://data.transportation.gov/stories/s/Highway-Rail-Incidents-Inventory-and-Trespasser-Hi/eqb9-f3e5/",
+        "refresh_cadence": "monthly",
+        "license": "Public domain",
+        "keywords": ["2026", "federal", "railroad", "administration", "fra", "hrgc", "highway", "rail", "grade", "crossing", "incidents", "map"]
+    },
+    {
+        "name": "fra_hrgc_incidents_detail_listing_2026",
+        "description": "Federal Railroad Administration: Incidents Listing (2026)",
+        "source_url": "https://data.transportation.gov/stories/s/Highway-Rail-Incidents-Inventory-and-Trespasser-Hi/eqb9-f3e5/",
+        "refresh_cadence": "monthly",
+        "license": "Public domain",
+        "keywords": ["2026", "federal", "railroad", "administration", "fra", "hrgc", "highway", "rail", "grade", "crossing", "incidents", "listing", "list", "detail", "detailed"]
+    },
+    {
+        "name": "fra_hrgc_state_incidents_summary_2022_to_2026",
+        "description": "Federal Railroad Administration: Incidents by States Summary (2022-2026)",
+        "source_url": "https://data.transportation.gov/stories/s/Highway-Rail-Incidents-Inventory-and-Trespasser-Hi/eqb9-f3e5/",
+        "refresh_cadence": "monthly",
+        "license": "Public domain",
+        "keywords": expand_years(["2022", "2026", "federal", "railroad", "administration", "fra", "hrgc", "highway", "rail", "grade", "crossing", "state", "incidents", "summary"])
+    },
+    {
+        "name": "fra_aar_rcaf_q3_submission_2026",
+        "description": "Federal Railroad Administration: Association American Railroads (AAR) Rail Cost Adjustment Factor Q3 Submission (2026)",
+        "source_url": "https://www.aar.org/data-center/",
+        "refresh_cadence": "near-real-time",
+        "license": "Public domain",
+        "keywords": ["2026", "federal", "railroad", "administration", "fra", "aar", "association", "american", "railroads", "rcaf", "rail", "cost", "adjustment", "factor", "q3", "quarter", "3", "submission"]
+    },
+    {
+        "name": "fra_aar_rcaf_q2_submission_2026",
+        "description": "Federal Railroad Administration: Association American Railroads (AAR) Rail Cost Adjustment Factor Q2 Submission (2026)",
+        "source_url": "https://www.aar.org/data-center/",
+        "refresh_cadence": "near-real-time",
+        "license": "Public domain",
+        "keywords": ["2026", "federal", "railroad", "administration", "fra", "aar", "association", "american", "railroads", "rcaf", "rail", "cost", "adjustment", "factor", "q2", "quarter", "2", "submission"]
+    },
+    {
+        "name": "fra_aar_rcaf_q1_submission_2026",
+        "description": "Federal Railroad Administration: Association American Railroads (AAR) Rail Cost Adjustment Factor Q1 Submission (2026)",
+        "source_url": "https://www.aar.org/data-center/",
+        "refresh_cadence": "near-real-time",
+        "license": "Public domain",
+        "keywords": ["2026", "federal", "railroad", "administration", "fra", "aar", "association", "american", "railroads", "rcaf", "rail", "cost", "adjustment", "factor", "q1", "quarter", "1", "submission"]
+    },
+    {
+        "name": "fra_aar_rcaf_q3_decision_2026",
+        "description": "Federal Railroad Administration: Association American Railroads (AAR) Rail Cost Adjustment Factor Q3 Decision (2026)",
+        "source_url": "https://www.aar.org/data-center/",
+        "refresh_cadence": "near-real-time",
+        "license": "Public domain",
+        "keywords": ["2026", "federal", "railroad", "administration", "fra", "aar", "association", "american", "railroads", "rcaf", "rail", "cost", "adjustment", "factor", "q3", "quarter", "3", "decision"]
+    },
+    {
+        "name": "fra_aar_rcaf_q2_decision_2026",
+        "description": "Federal Railroad Administration: Association American Railroads (AAR) Rail Cost Adjustment Factor Q2 Decision (2026)",
+        "source_url": "https://www.aar.org/data-center/",
+        "refresh_cadence": "near-real-time",
+        "license": "Public domain",
+        "keywords": ["2026", "federal", "railroad", "administration", "fra", "aar", "association", "american", "railroads", "rcaf", "rail", "cost", "adjustment", "factor", "q2", "quarter", "2", "decision"]
+    },
+    {
+        "name": "fra_aar_rcaf_q1_decision_2026",
+        "description": "Federal Railroad Administration: Association American Railroads (AAR) Rail Cost Adjustment Factor Q1 Decision (2026)",
+        "source_url": "https://www.aar.org/data-center/",
+        "refresh_cadence": "near-real-time",
+        "license": "Public domain",
+        "keywords": ["2026", "federal", "railroad", "administration", "fra", "aar", "association", "american", "railroads", "rcaf", "rail", "cost", "adjustment", "factor", "q1", "quarter", "1", "decision"]
+    },
+    
+
+
+
 
 ]
 

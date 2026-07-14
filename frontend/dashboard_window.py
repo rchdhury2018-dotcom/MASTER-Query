@@ -4,7 +4,9 @@ from tkinter import messagebox
 import requests
 from PIL import Image, ImageTk # Install pillow
 from answer_window import AnswerWindow
+import os
 from pathlib import Path
+from dotenv import load_dotenv
 BACKEND_URL = "http://localhost:8000"
 
 
@@ -85,22 +87,31 @@ class DashboardWindow:
     def _show_empty_state(self):
         for w in self.main_panel.winfo_children():
             w.destroy()
+
         image_path = Path(__file__).parent / "Images" / "magnifying_glass.png"
-        self.icon = ImageTk.PhotoImage(Image.open(image_path).resize((300, 200)))
+        self.icon = ImageTk.PhotoImage(
+            Image.open(image_path).resize((300, 200))
+        )
+
+        # Center container: It changes with dashboard window
+        center_frame = tk.Frame(self.main_panel, bg="white")
+        center_frame.pack(expand=True)
 
         tk.Label(
-            self.main_panel,
+            center_frame,
             image=self.icon,
             bg="white"
-        ).place(x=280, y=90)
-        
+        ).pack(pady=(0, 20))
+
         tk.Label(
-            self.main_panel,
+            center_frame,
             text="Find files, information, etc.",
             font=("Abadi ExtraLight", 12),
             fg="gray",
             bg="white"
-        ).place(x=340, y=300)
+        ).pack()
+
+       
     
     # ================= SUBMIT QUERY =================
     def _submit(self, event=None):

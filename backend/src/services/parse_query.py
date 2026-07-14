@@ -58,8 +58,19 @@ def _tokenize(text) -> list[str]:
     tokens = []
     words = re.findall(r"\b\w+\b", text.lower()) # Finds all sequence of word characters that are word bounded
     for word in words:
-        if word not in STOPWORDS:
-            tokens.append(word)
+        if "(" and ")" in word:
+            word = word.strip("(")
+            word = word.strip(")")
+        if ":" in word:
+            word = word.strip(":")
+        if "," in word:
+            word = word.strip(",")
+
+        if word.lower() not in STOPWORDS:
+            if "-" in word: # If a word has "-," it might likely be a range of years or just joint words
+                tokens.extend(word.split("-"))
+            else:
+                tokens.append(word)
     
     return tokens
 

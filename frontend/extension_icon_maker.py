@@ -1,3 +1,5 @@
+# Returns a hicon from extension and returns a hicon converted into an image 
+
 import win32gui
 import win32con
 from win32com.shell import shell, shellcon
