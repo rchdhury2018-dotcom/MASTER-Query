@@ -67,6 +67,7 @@ def _score_datasets(candidates, q: ParsedQuery) -> int | None:
             score += 10
 
         for kw in (keywords or []):
+            
             if kw in q.keywords:
                     score += 1
         if score > 0:

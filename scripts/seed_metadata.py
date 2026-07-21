@@ -159,12 +159,12 @@ DATASETS = [
         "keywords": ["2026", "monthly", "complete", "ridership", "ntd", "national transit", "complete monthly ridership", "bts"]
     },
     {
-        "name": "bts_nhtsa_fars_2024_national_acc",
-        "description": "BTS NHTSA Fatality Analysis Reporting System (FARS): 2024 Adaptive Cruise Control (ACC) Fatality Data",
+        "name": "bts_nhtsa_fars_2024_acc",
+        "description": "BTS National Highway Traffic Safety Administration (NHTSA) Fatality Analysis Reporting System (FARS): 2024 Adaptive Cruise Control (ACC) Fatality Data",
         "source_url": "https://www.nhtsa.gov/file-downloads?p=nhtsa/downloads/FARS/2024/National/",
         "refresh_cadence": "annual",
         "license": "Public domain",
-        "keywords": ["2024", "fars", "fatality", "fatalities", "nhtsa", "acc", "adaptive", "cruise", "control", "national", "fatality", "analysis", "reporting", "national", "highway", "traffic", "safety", "administration", "bts"]
+        "keywords": ["2024", "fars", "fatality", "fatalities", "nhtsa", "acc", "adaptive", "cruise", "control", "national", "fatality", "analysis", "reporting", "highway", "traffic", "safety", "administration", "bts"]
     },
     {
         "name": "bts_commute_2016_to_2020_acs_to_work_table_1",
@@ -232,7 +232,7 @@ DATASETS = [
     },
     {
         "name": "bts_nhtsa_fars_api_list_2014_to_2015",
-        "description": "BTS NHTSA Fatality Analysis Reporting System (FARS): API Crash List Data (2014–2015)",
+        "description": "BTS National Highway Traffic Safety Administration (NHTSA) Fatality Analysis Reporting System (FARS): API Crash List Data (2014–2015)",
         "source_url": "https://crashviewer.nhtsa.dot.gov/crashviewer/crashapi",
         "refresh_cadence": "annual",
         "license": "Public domain",
@@ -279,7 +279,7 @@ DATASETS = [
         "keywords": ["faa", "dfw", "dallas", "fort", "worth", "international", "airport", "passenger", "may", "2026"]
     },
     {
-        "name": "faa_airport_capacity_profiles_national_static_2014",
+        "name": "faa_airport_capacity_profiles_static_2014",
         "description": "FAA Airport Capacity Profiles: National Static Data (July 2014)",
         "source_url": "https://www.faa.gov/airports/planning_capacity/profiles",
         "refresh_cadence": "annual",
@@ -287,7 +287,7 @@ DATASETS = [
         "keywords": ["faa", "airport", "capacity", "profiles", "national", "static", "july", "2014"]
     },
     {
-        "name": "fra_stb_rail_service_carrier_data_weekly_national_2017_2026",
+        "name": "fra_stb_rail_service_carrier_data_weekly_2017_2026",
         "description": "FRA Surface Transportation Board (STB): Weekly Class I Rail Carrier Service Data (2017–2026)",
         "source_url": "https://www.stb.gov/reports-data/rail-service-data/",
         "refresh_cadence": "near-real-time",
@@ -327,7 +327,7 @@ DATASETS = [
         "keywords": expand_months(["fry", "steamship", "authority", "woods", "hole", "martha's", "vineyard", "ferry", "schedule", "june", "september", "2026"])
     },
     { 
-        "name": "fry_bts_ncfo_operator_us_national_2024",
+        "name": "fry_bts_ncfo_operator_us_2024",
         "description": "BTS National Census of Ferry Operators (NCFO), U.S. ferry operators, United States ferry services, ferry census data, 2024",
         "source_url": "https://www.bts.gov/NCFO",
         "refresh_cadence": "biennial",
@@ -351,14 +351,14 @@ DATASETS = [
         "keywords": ["fry", "usace", "wtlus", "waterborne", "transportation", "lines", "united", "states", "army", "corps", "engineers", "vessel", "data", "companies", "characteristics", "maritime", "commerce", "statistics", "report", "2023"]
     },
     { # Start here
-        "name": "fry_bts_transit_safety_incidents_us_national_1990_to_2024",
-        "description": "FRY BTS transit safety mode incidents reported, U.S. (1990–2024)",
+        "name": "fry_bts_transit_safety_incidents_us_1990_to_2024",
+        "description": "FRY BTS National transit safety mode incidents reported, U.S. (1990–2024)",
         "source_url": "https://www.bts.gov/content/transit-safety-data-modea-all-reported-incidentsb",
         "refresh_cadence": "annual",
         "license": "Public domain",
-        "keywords": expand_years(["fry", "bts", "transit", "safety", "mode", "us", "u.s.", "united", "states", "incidents", "reported", "1990", "2024"])
+        "keywords": expand_years(["fry", "bts", "transit", "safety", "mode", "us", "u.s.", "united", "states", "incidents", "reported", "1990", "2024", "national"])
     },
-    {
+    { # runtime problems
         "name": "faa_kaggle_us_dot_2015_flight_delays_cancellations",
         "description": "Kaggle U.S. national flights: departure times and delays (2015)",
         "source_url": "https://www.kaggle.com/datasets/usdot/flight-delays/data",
@@ -367,7 +367,7 @@ DATASETS = [
         "keywords": ["national", "us", "u.s.", "united", "states", "faa", "2015", "flights", "kaggle", "time", "departure", "delays", "dot", "department", "transportation", "airport", "origin", "tail", "number", "cancellations"]
     },
     { # Start here
-        "name": "faa_kaggle_national_2019_to_2023_flights_delays_cancellations",
+        "name": "faa_kaggle_2019_to_2023_flights_delays_cancellations",
         "description": "Kaggle: 2015 U.S. flights with departure time, delays, and cancellations",
         "source_url": "https://www.kaggle.com/datasets/patrickzel/flight-delay-and-cancellation-dataset-2019-2023?select=flights_sample_3m.csv",
         "refresh_cadence": "static",
@@ -390,8 +390,8 @@ DATASETS = [
         "license": "Public domain",
         "keywords": expand_years(["faa", "panynj", "2000", "2026", "airport", "traffic", "jfk", "lga", "ewr", "swfs", "port", "authority", "new", "york", "jersey"])
     },
-    {
-        "name": "trn_fta_cost_database_sept_2024",
+    { # Problem entry
+        "name": "fta_cost_database_sept_2024",
         "description": "FTA Transit Resource Network (TRN) transit cost database (September 2024)",
         "source_url": "https://www.transit.dot.gov/capital-cost-database",
         "refresh_cadence": "annual",
@@ -479,7 +479,7 @@ DATASETS = [
         "keywords": ["fra", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "agency"]
     },
     {
-        "name": "bts_amtrak_otp_trends_delay_causes_national_annual_report",
+        "name": "bts_amtrak_otp_trends_delay_causes_annual_report",
         "description": "BTS Amtrak On-Time Performance Trends and Hours of Delay by Cause (1980–2024)",
         "source_url": "https://www.bts.gov/content/amtrak-time-performance-trends-and-hours-delay-cause",
         "refresh_cadence": "annual",
@@ -487,7 +487,7 @@ DATASETS = [
         "keywords": expand_years(["1980", "2024", "1980-2024", "fra", "bts", "on", "time", "performance", "amtrak", "national", "trends", "delay", "otp", "annual", "report", "cause"])
     },
     {
-        "name": "fra_enforcement_annual_report_national_2021",
+        "name": "fra_enforcement_annual_report_2021",
         "description": "Federal Railroad Administration: Fiscal Year 2021 Enforcement Report",
         "source_url": "https://railroads.dot.gov/sites/fra.dot.gov/files/2022-05/FY21%20Annual%20Enforcement%20Report.pdf",
         "refresh_cadence": "annual",
@@ -495,7 +495,7 @@ DATASETS = [
         "keywords": ["2021", "federal", "railroad", "administration", "fra", "enforcement", "safety", "civil", "penalties", "national", "annual", "report"]
     },
     {
-        "name": "fra_state_rail_plans_national_2016_alaska",
+        "name": "fra_state_rail_plans_2016_alaska",
         "description": "Federal Railroad Administration: Alaska Fiscal Year 2021 Enforcement Report",
         "source_url": "https://railroads.dot.gov/rail-network-development/planning/systems-planning/inventory-state-rail-plans",
         "refresh_cadence": "quarterly",
@@ -503,7 +503,7 @@ DATASETS = [
         "keywords": ["2016", "federal", "railroad", "administration", "fra", "state", "rail", "plan", "national", "alaska"]
     },
     {
-        "name": "fra_state_rail_plans_national_2014_alabama",
+        "name": "fra_state_rail_plans_2014_alabama",
         "description": "Federal Railroad Administration: Alabama Rail Plan Summary (2014)",
         "source_url": "https://railroads.dot.gov/rail-network-development/planning/systems-planning/inventory-state-rail-plans",
         "refresh_cadence": "quarterly",
@@ -511,7 +511,7 @@ DATASETS = [
         "keywords": ["2014", "federal", "railroad", "administration", "fra", "state", "rail", "plan", "national", "alabama"]
     },
     {
-        "name": "fra_state_rail_plans_national_2017_dc",
+        "name": "fra_state_rail_plans_2017_dc",
         "description": "FRA 2017 state rail plan: District of Columbia",
         "source_url": "https://railroads.dot.gov/rail-network-development/planning/systems-planning/inventory-state-rail-plans",
         "refresh_cadence": "quarterly",
@@ -605,6 +605,78 @@ DATASETS = [
         "refresh_cadence": "near-real-time",
         "license": "Public domain",
         "keywords": ["2026", "federal", "railroad", "administration", "fra", "aar", "association", "american", "railroads", "rcaf", "rail", "cost", "adjustment", "factor", "q1", "quarter", "1", "decision"]
+    },
+    {
+        "name": "bts_faa_14_cfr_part_145_av_repair_stations",
+        "description": "FAA 14 CFR Part 145 aviation repair station certification, facilities, maintenance, and operational requirements information",
+        "source_url": "https://www.faa.gov/data_research/aviation_data_statistics/data_downloads",
+        "refresh_cadence": "annual",
+        "license": "Public domain",
+        "keywords": ["2026", "faa", "14", "code", "federal", "regulations", "cfr", "aviation", "av", "facilities", "part", "145", "repair", "station", "operational", "requirements"]
+    },
+    {
+        "name": "bts_faa_14_cfr_part_147_av_mechanical_schools",
+        "description": "FAA 14 CFR Part 147 aviation maintenance schools and facilities providing information on approved mechanical training programs, school locations, and aviation maintenance education requirements",
+        "source_url": "https://www.faa.gov/data_research/aviation_data_statistics/data_downloads",
+        "refresh_cadence": "annual",
+        "license": "Public domain",
+        "keywords": ["2026", "faa", "14", "code", "federal", "regulations", "cfr", "aviation", "av", "facilities", "part", "147", "mechanical", "school", "operational", "requirements", "education"]
+    },
+    {
+        "name": "bts_faa_14_cfr_part_141_av_pilot_schools",
+        "description": "FAA 14 CFR Part 141 pilot schools and facilities providing information on approved flight programs, certifications, locations, contacts, and operational education requirements",
+        "source_url": "https://www.faa.gov/data_research/aviation_data_statistics/data_downloads",
+        "refresh_cadence": "annual",
+        "license": "Public domain",
+        "keywords": ["2026", "faa", "14", "code", "federal", "regulations", "cfr", "aviation", "av", "facilities", "part", "141", "pilot", "school", "operational", "requirements", "education"]
+    },
+    {
+        "name": "bts_faa_14_cfr_part_142_av_training_centers",
+        "description": "FAA 14 CFR Part 142 aviation training centers and facilities providing information on approved training programs, certifications, locations, contacts, and operational education requirements",
+        "source_url": "https://www.faa.gov/data_research/aviation_data_statistics/data_downloads",
+        "refresh_cadence": "annual",
+        "license": "Public domain",
+        "keywords": ["2026", "faa", "14", "code", "federal", "regulations", "cfr", "aviation", "av", "facilities", "part", "142", "training", "center", "operational", "requirements", "education"]
+    },
+    {
+        "name": "fta_analysis_capital_cost_database_report_june_2025",
+        "description": "Federal Transit Administration (FTA): Analysis of Capital Cost Database report (June 2025)",
+        "source_url": "https://enotrans.org/eno-resources/analysis-of-the-federal-transit-administrations-capital-cost-database/",
+        "refresh_cadence": "annual",
+        "license": "Public domain",
+        "keywords": ["june", "2025", "fta", "federal", "transit", "administration", "analysis", "capital", "cost", "database", "report"]
+    },
+    {
+        "name": "faa_massport_boston_logan_international_airport_report_may_2026",
+        "description": "FAA Massachusetts Port Authority (MASSPORT): Boston Logan International Airport Statistics (May 2026)",
+        "source_url": "https://www.massport.com/logan-airport/about-logan/airport-statistics",
+        "refresh_cadence": "monthly",
+        "license": "Public domain",
+        "keywords": ["may", "2026", "faa", "massport", "massachusetts", "port", "authority", "boston", "logan", "international", "airport", "statistics"]
+    },
+    {
+        "name": "bts_us_waterborne_foreign_trade_customs_port_2000_to_2017",
+        "description": "BTS U.S. Waterborne Foreign Trade by U.S. Customs Port (2000-2017)",
+        "source_url": "https://www.maritime.dot.gov/data-reports/data-statistics/data-statistics",
+        "refresh_cadence": "near-real-time",
+        "license": "Public domain",
+        "keywords": expand_years(["2000", "2017", "bts", "waterborne", "foreign", "trade", "customs", "united", "states", "us", "u.s.", "port"])
+    },
+    {
+        "name": "bts_enplanements_all_commercial_service_airport_rank_2023",
+        "description": "BTS CY 2023 Passenger Boarding: Enplanements at All Commercial Service Airports (by Rank)",
+        "source_url": "https://www.faa.gov/airports/planning_capacity/passenger_allcargo_stats/passenger/previous_years",
+        "refresh_cadence": "annual",
+        "license": "Public domain",
+        "keywords": ["2023", "cy", "bts", "enplanements", "all", "commercial", "rank", "service", "passenger", "boarding"]
+    },
+    {
+        "name": "bts_enplanements_all_commercial_service_airport_primary_general_aviation_2023",
+        "description": "BTS CY 2023 Passenger Boarding: Enplanements at All Commercial Service Airports (Primary, Non-primary Commercial Service, and General Aviation)",
+        "source_url": "https://www.faa.gov/airports/planning_capacity/passenger_allcargo_stats/passenger/previous_years",
+        "refresh_cadence": "annual",
+        "license": "Public domain",
+        "keywords": ["2023", "cy", "bts", "enplanements", "all", "commercial", "primary", "non", "general", "aviation", "service", "passenger", "boarding"]
     },
     
 
