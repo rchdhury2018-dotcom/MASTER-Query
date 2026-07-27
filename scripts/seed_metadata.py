@@ -668,7 +668,7 @@ DATASETS = [
         "source_url": "https://www.faa.gov/airports/planning_capacity/passenger_allcargo_stats/passenger/previous_years",
         "refresh_cadence": "annual",
         "license": "Public domain",
-        "keywords": ["2023", "cy", "bts", "enplanements", "all", "commercial", "rank", "service", "passenger", "boarding"]
+        "keywords": ["2023", "cy", "bts", "enplanements", "all", "commercial", "rank", "service", "passenger", "boarding", "airport", "airports"]
     },
     {
         "name": "bts_enplanements_all_commercial_service_airport_primary_general_aviation_2023",
@@ -676,7 +676,23 @@ DATASETS = [
         "source_url": "https://www.faa.gov/airports/planning_capacity/passenger_allcargo_stats/passenger/previous_years",
         "refresh_cadence": "annual",
         "license": "Public domain",
-        "keywords": ["2023", "cy", "bts", "enplanements", "all", "commercial", "primary", "non", "general", "aviation", "service", "passenger", "boarding"]
+        "keywords": ["2023", "cy", "bts", "enplanements", "all", "commercial", "primary", "non", "general", "aviation", "service", "passenger", "boarding", "airport", "airports"]
+    },
+    {
+        "name": "bts_airport_qualifying_cargo_rank_order_percent_change_2023",
+        "description": "BTS CY 2023 All-Cargo Airports by Landed Weight: Qualifying Cargo Airports, Rank Order, and Percent Change from 2022",
+        "source_url": "https://www.faa.gov/airports/planning_capacity/passenger_allcargo_stats/passenger/previous_years",
+        "refresh_cadence": "annual",
+        "license": "Public domain",
+        "keywords": ["2023", "cy", "bts", "qualifying", "landed", "weight", "all", "cargo", "rank", "order", "percent", "change", "2022", "service", "passenger", "boarding", "airport", "airports"]
+    },
+    {
+        "name": "bts_fhwa_performance_measures_congestion_reliability_june_2018",
+        "description": "BTS Federal Highway Administration (FHA): National Performance Measures for Congestion, Reliability, and Freight, and CMAQ Traffic Congestion (June 2018)",
+        "source_url": "https://www.fhwa.dot.gov/tpm/guidance/hif18040.pdf",
+        "refresh_cadence": "annual",
+        "license": "Public domain",
+        "keywords": ["2018", "june", "bts", "qualifying", "fha", "federal", "highway", "administration", "national", "performance", "measures", "congestion", "reliability", "frieght", "cmaq", "traffic"]
     },
     
 

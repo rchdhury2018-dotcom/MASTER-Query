@@ -637,7 +637,7 @@ Use this to find any missing files in the files table if dataset name doesn't ap
 SELECT d.id, d.name
 FROM datasets d
 WHERE NOT EXISTS (
-    SELECT 1
+    SELECT 1 # Basically NULL. Only wants to find matching d.name
     FROM files f
     WHERE f.s3_key ILIKE '%' || d.name || '%'
 );

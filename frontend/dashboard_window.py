@@ -20,6 +20,7 @@ class DashboardWindow:
         self.root = root
         self.answer_window = None
         self.placeholder = None
+        self.return_toggle = False
         root.title("MASTER • Query")
         root.geometry("900x600")
 
@@ -78,6 +79,7 @@ class DashboardWindow:
             if self.entry.get() == "":
                 self.entry.insert(0, self.placeholder)
                 self.entry.config(fg="grey")
+            
         
 
                 
@@ -109,9 +111,8 @@ class DashboardWindow:
         self.dropdown.bind("<Down>", self.navigate_down) # This helps navigate up and down the dropdown search filter
         self.dropdown.bind("<Up>", self.navigate_up)
         self.dropdown.bind("<Return>", self.select_item) 
-        
         self.entry.bind("<Return>", self._submit) # This is for the enter button
-        self.dropdown.bind("<Double-Button-1>", self.select_item) # This is for the double click button
+        self.dropdown.bind("<Button-1>", self.select_item) # This is for the one click button
         self.autocompleter = DescriptionAutocomplete()
         for desc in dataset_descriptions:
             self.autocompleter.add_description(desc) # This adds the descriptions to the search filter list
@@ -132,6 +133,8 @@ class DashboardWindow:
         self.main_panel = tk.Frame(root, bg="white", highlightthickness=1, highlightbackground="#ccc")
         self.main_panel.pack(fill="both", expand=True, padx=20, pady=20)
         self._show_empty_state()
+
+
 
     # ================= EMPTY STATE =================
     def _show_empty_state(self):
@@ -188,7 +191,7 @@ class DashboardWindow:
         for item in matches:
             self.dropdown.insert(tk.END, item)
 
-       # Position popup directly under the Entry
+       # Position popup directly under the Entry field
         self.popup.update_idletasks()
 
         x = self.entry.winfo_rootx()
@@ -201,7 +204,7 @@ class DashboardWindow:
         self.dropdown.pack(fill="both", expand=True)
         self.popup.deiconify()
         self.popup.lift()
-        #self.dropdown.pack(fill="x", pady=(0, 5)) # fill="x" means the element will stretch horizontally to mathc width of it parent containor
+        #self.dropdown.pack(fill="x", pady=(0, 5)) # fill="x" means the element will stretch horizontally to match width of it parent containor
 
     def navigate_down(self, event=None):
         """Move selection down in the dropdown."""
@@ -242,6 +245,7 @@ class DashboardWindow:
 
         return "break"
 
+    
     def hide_dropdown(self):
         """Hide the dropdown."""
         self.dropdown.pack_forget()
@@ -267,15 +271,14 @@ class DashboardWindow:
             return
 
         value = self.dropdown.get(self.dropdown.curselection())
-
+        
         # Put selected value into the Entry
         self.query_var.set(value)
 
-        # Hide dropdown
-        self.hide_dropdown()
-
         # Return focus to Entry
         self.entry.focus_set()
+
+        
 
     # ================ CLEAR =================== 
     def _clear(self, event=None):
@@ -295,7 +298,7 @@ class DashboardWindow:
         if not query or (query == self.placeholder):
             messagebox.showwarning("Empty query", "Type a query first.")
             return
-
+        self.hide_dropdown()
         self._show_loading()
 
         try:
