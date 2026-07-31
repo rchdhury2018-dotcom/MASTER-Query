@@ -62,7 +62,7 @@ class FeedbackSubmission:
                 self.submission_received.resizable(False, False)
                 tk.Label(
                     self.submission_received,
-                    text="Submission Received"
+                    text="Submission Received!"
                 ).pack(expand=True)
                 self.submission_received.mainloop()
 
