@@ -33,6 +33,14 @@ CREATE TABLE IF NOT EXISTS request_cache (
     response_time_ms  INTEGER,
     requested_at      TIMESTAMPTZ DEFAULT NOW()
 );
+
+-- File Feedback Cache: Tracks user feedback based on whether they give feedback or not
+CREATE TABLE IF NOT EXISTS file_feedback_cache (
+    feedback_id SERIAL PRIMARY KEY, 
+    id INTEGER, 
+    feedback TEXT
+);
+
  
 CREATE INDEX idx_files_dataset_date ON files (dataset_id, file_date);
 CREATE INDEX idx_request_cache_time ON request_cache (requested_at);

@@ -23,7 +23,6 @@ class DashboardWindow:
         self.return_toggle = False
         root.title("MASTER • Query")
         root.geometry("900x600")
-
         # ================= HEADER =================
         header = tk.Frame(root, bg="#0f5c7a", height=70)
         header.pack(fill="x")

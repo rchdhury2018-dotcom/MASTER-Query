@@ -7,6 +7,7 @@ from pathlib import Path
 import os
 from dotenv import load_dotenv
 from PIL import Image, ImageTk
+from feedback_submission import FeedbackSubmission
 from extension_icon_maker import get_extension_icon, hicon_to_image
 BASE_DIR = Path(__file__).resolve().parent.parent
 ENV_PATH = BASE_DIR /"infra" / ".env"
@@ -36,7 +37,17 @@ class AnswerWindow(tk.Frame):
 
         self.icon_label = tk.Label(self.file_frame, bg="white")
         self.icon_label.grid(row=0, column=4, sticky="e", padx=(10, 0)) 
-        
+
+        # ================== FEEDBACK LINK =======================
+
+        self.link = tk.Label(
+            self,
+            text="Submit File Feedback",
+            fg="blue",
+            cursor="hand2"
+        )
+        self.link.pack(pady=20)
+        self.link.bind("<Button-1>", self.open_submit_feedback_link)
 
         # ================= HINT =================
         self.hint = tk.Label(
@@ -52,6 +63,8 @@ class AnswerWindow(tk.Frame):
         self._content = None
         self._filename = "data.csv"
 
+    
+    
     # ================= DISPLAY RESULT =================
     def display(self, response: requests.Response):
         self._content = response.content
@@ -76,7 +89,7 @@ class AnswerWindow(tk.Frame):
             hicon = get_extension_icon(f".{self.extension.lower()}")
             icon = hicon_to_image(hicon)
             
-            icon.save(".\Images\icon.png")
+            icon.save(".\\Images\\icon.png")
 
             self.icon = ImageTk.PhotoImage(Image.open(".\Images\icon.png").resize((32, 32)))
             
@@ -89,10 +102,6 @@ class AnswerWindow(tk.Frame):
             self.icon_label.config(image=self.icon)
 
             self.icon_label.image = self.icon # Prevents image from being garbage collected
-
-            
-            
-            
 
             
 
@@ -108,3 +117,7 @@ class AnswerWindow(tk.Frame):
         if path:
             with open(path, "wb") as f:
                 f.write(self._content)
+
+    # ============== FEEDBACK SUBMISSION LINK ====================
+    def open_submit_feedback_link(self, event):
+        FeedbackSubmission(self._filename)
