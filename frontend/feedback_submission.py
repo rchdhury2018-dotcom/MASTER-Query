@@ -12,7 +12,9 @@ with psycopg.connect(DB_URL, autocommit=True) as conn, conn.cursor() as cur: # E
     FROM request_cache 
     ORDER BY id DESC 
     LIMIT 1;""")
-    cache_id, raw_query = cur.fetchone()
+    content = cur.fetchone()
+    if content is not None:
+        cache_id, raw_query = content
 class FeedbackSubmission:
     def __init__(self, file_name):
         self.window_root = tk.Tk()
