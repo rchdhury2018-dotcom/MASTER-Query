@@ -91,7 +91,7 @@ class AnswerWindow(tk.Frame):
             
             icon.save(".\\Images\\icon.png")
 
-            self.icon = ImageTk.PhotoImage(Image.open(".\Images\icon.png").resize((32, 32)))
+            self.icon = ImageTk.PhotoImage(Image.open(".\\Images\\icon.png").resize((32, 32)))
             
             
             
