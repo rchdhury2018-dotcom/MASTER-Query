@@ -52,7 +52,7 @@ class FeedbackSubmission:
             with psycopg.connect(DB_URL, autocommit=True) as conn, conn.cursor() as cur:
 
                 
-                cur.execute("""INSERT INTO file_feedback_cache (id, feedback)
+                cur.execute("""INSERT INTO file_feedback_cache (request_cache_id, feedback)
                                 VALUES (%s, %s)
                             """, (cache_id, feedback_text))
 
