@@ -292,7 +292,7 @@ DATASETS = [
         "source_url": "https://www.stb.gov/reports-data/rail-service-data/",
         "refresh_cadence": "near-real-time",
         "license": "Public domain",
-        "keywords": expand_years(["fra", "stb", "surface", "transportation", "board", "rail", "service", "carrier", "weekly", "national", "class", "1", "i", "roads", "2017", "2026"])
+        "keywords": expand_years(["fra", "federal", "railroad", "administration", "stb", "surface", "transportation", "board", "rail", "service", "carrier", "weekly", "national", "class", "1", "i", "roads", "2017", "2026"])
     },
     {
         "name": "fra_rail_equipment_accident_incident_form_54_data",
@@ -404,7 +404,7 @@ DATASETS = [
         "source_url": "https://metra.com/developers",
         "refresh_cadence": "real-time",
         "license": "Public domain",
-        "keywords": ["fra", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "trips"]
+        "keywords": ["fra", "federal", "railroad", "administration", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "trips"]
     },
     {
         "name": "fra_gtfs_static_schedule_routes",
@@ -412,7 +412,7 @@ DATASETS = [
         "source_url": "https://metra.com/developers",
         "refresh_cadence": "real-time",
         "license": "Public domain",
-        "keywords": ["fra", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "routes"]
+        "keywords": ["fra", "federal", "railroad", "administration", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "routes"]
     },
     {
         "name": "fra_gtfs_static_schedule_shapes",
@@ -420,7 +420,7 @@ DATASETS = [
         "source_url": "https://metra.com/developers",
         "refresh_cadence": "real-time",
         "license": "Public domain",
-        "keywords": ["fra", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "shapes"]
+        "keywords": ["fra", "federal", "railroad", "administration", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "shapes"]
     },
     {
         "name": "fra_gtfs_static_schedule_stops",
@@ -428,7 +428,7 @@ DATASETS = [
         "source_url": "https://metra.com/developers",
         "refresh_cadence": "real-time",
         "license": "Public domain",
-        "keywords": ["fra", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "stops"]
+        "keywords": ["fra", "federal", "railroad", "administration", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "stops"]
     },
     {
         "name": "fra_gtfs_static_schedule_stop_times",
@@ -436,7 +436,7 @@ DATASETS = [
         "source_url": "https://metra.com/developers",
         "refresh_cadence": "real-time",
         "license": "Public domain",
-        "keywords": ["fra", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "stop", "times"]
+        "keywords": ["fra", "federal", "railroad", "administration", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "stop", "times"]
     },
     {
         "name": "fra_gtfs_static_schedule_fare_rules",
@@ -444,7 +444,7 @@ DATASETS = [
         "source_url": "https://metra.com/developers",
         "refresh_cadence": "real-time",
         "license": "Public domain",
-        "keywords": ["fra", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "fare", "rules"]
+        "keywords": ["fra", "federal", "railroad", "administration", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "fare", "rules"]
     },
     {
         "name": "fra_gtfs_static_schedule_fare_attributes",
@@ -452,7 +452,7 @@ DATASETS = [
         "source_url": "https://metra.com/developers",
         "refresh_cadence": "real-time",
         "license": "Public domain",
-        "keywords": ["fra", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "fare", "attributes"]
+        "keywords": ["fra", "federal", "railroad", "administration", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "fare", "attributes"]
     },
     {
         "name": "fra_gtfs_static_schedule_calendar_dates",
@@ -460,7 +460,7 @@ DATASETS = [
         "source_url": "https://metra.com/developers",
         "refresh_cadence": "real-time",
         "license": "Public domain",
-        "keywords": ["fra", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "calendar", "dates"]
+        "keywords": ["fra", "federal", "railroad", "administration", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "calendar", "dates"]
     },
     {
         "name": "fra_gtfs_static_schedule_calendar",
@@ -468,7 +468,7 @@ DATASETS = [
         "source_url": "https://metra.com/developers",
         "refresh_cadence": "real-time",
         "license": "Public domain",
-        "keywords": ["fra", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "calendar"]
+        "keywords": ["fra", "federal", "railroad", "administration", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "calendar"]
     },
     {
         "name": "fra_gtfs_static_schedule_agency",
@@ -476,7 +476,7 @@ DATASETS = [
         "source_url": "https://metra.com/developers",
         "refresh_cadence": "real-time",
         "license": "Public domain",
-        "keywords": ["fra", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "agency"]
+        "keywords": ["fra", "federal", "railroad", "administration", "gtfs", "general", "transit", "feed", "specification", "static", "schedule", "agency"]
     },
     {
         "name": "bts_amtrak_otp_trends_delay_causes_annual_report",
@@ -694,7 +694,51 @@ DATASETS = [
         "license": "Public domain",
         "keywords": ["2018", "june", "bts", "qualifying", "fha", "federal", "highway", "administration", "national", "performance", "measures", "congestion", "reliability", "frieght", "cmaq", "traffic"]
     },
+    {
+        "name": "bts_nts_us_energy_intensity_certificated_air_carriers_all_services",
+        "description": "BTS National Transportation Statistics(NTS) U.S. Energy Intensity of Certificated Air Carriers, All Services data",
+        "source_url": "https://www.bts.gov/topics/national-transportation-statistics",
+        "refresh_cadence": "monthly",
+        "license": "Public domain", # All files are public
+        "keywords": expand_years(["1960", "2025", "bts", "national", "transportation", "energy", "nts", "intensity", "air", "carriers", "all", "services" "us", "u.s.", "united", "states"])
     
+    },
+    {
+        "name": "bts_nts_us_energy_intensity_amtrak_services",
+        "description": "BTS National Transportation Statistics(NTS) U.S. Energy Intensity of of Amtrak Services data",
+        "source_url": "https://www.bts.gov/topics/national-transportation-statistics",
+        "refresh_cadence": "monthly",
+        "license": "Public domain", # All files are public
+        "keywords": expand_years(["1975", "2025", "bts", "national", "transportation", "energy", "nts", "intensity", "amtrak", "services" "us", "u.s.", "united", "states"])
+        
+    },
+    {
+        "name": "bts_nts_us_bus_occupant_safety",
+        "description": "BTS National Transportation Statistics(NTS) U.S. Bus Occupant Safety data",
+        "source_url": "https://www.bts.gov/topics/national-transportation-statistics",
+        "refresh_cadence": "monthly",
+        "license": "Public domain", # All files are public
+        "keywords": expand_years(["1975", "2025", "bts", "national", "transportation", "nts", "bus", "occupant", "safety" "us", "u.s.", "united", "states"])
+            
+    },
+    {
+        "name": "bts_nts_us_truck_occupant_safety",
+        "description": "BTS National Transportation Statistics(NTS) U.S. Truck Occupant Safety data",
+        "source_url": "https://www.bts.gov/topics/national-transportation-statistics",
+        "refresh_cadence": "monthly",
+        "license": "Public domain", # All files are public
+        "keywords": expand_years(["1975", "2025", "bts", "national", "transportation", "nts", "truck", "occupant", "safety" "us", "u.s.", "united", "states"])
+                
+    },
+    {
+        "name": "fra_us_railroad_exam_employee_recruitment_retention",
+        "description": "FRA U.S. Examination of Employee Recruitment and Retention in the U.S. Railroad Industry data",
+        "source_url": "https://www.bts.gov/topics/national-transportation-statistics",
+        "refresh_cadence": "quarterly",
+        "license": "Public domain", # All files are public
+        "keywords": ["2007", "fra", "federal", "railroad", "administration", "examination", "employee", "recruitment", "retention", "us", "u.s.", "united", "states", "industry"]
+                    
+    },
 
 
 

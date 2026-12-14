@@ -23,6 +23,11 @@ class DashboardWindow:
         self.return_toggle = False
         root.title("MASTER • Query")
         root.geometry("900x600")
+        image_path = Path(__file__).parent / "Images" / "app_icon.png"
+        self.app_icon = ImageTk.PhotoImage(
+            Image.open(image_path).resize((300, 200))
+        )
+        root.iconphoto(True, self.app_icon)
         # ================= HEADER =================
         header = tk.Frame(root, bg="#0f5c7a", height=70)
         header.pack(fill="x")

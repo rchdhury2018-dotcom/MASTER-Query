@@ -3,6 +3,7 @@ import os
 import psycopg
 from pathlib import Path
 from dotenv import load_dotenv
+from PIL import Image, ImageTk
 BASE_DIR = Path(__file__).resolve().parent.parent
 ENV_PATH = BASE_DIR / "infra" / ".env"
 load_dotenv(dotenv_path=ENV_PATH)
@@ -16,13 +17,18 @@ with psycopg.connect(DB_URL, autocommit=True) as conn, conn.cursor() as cur: # E
     if content is not None:
         cache_id, raw_query = content
 class FeedbackSubmission:
-    def __init__(self, file_name):
-        self.window_root = tk.Tk()
+    def __init__(self, parent, file_name):
+        self.window_root = tk.Toplevel(parent)
         self.window_root.geometry("1050x150")
         self.window_root.resizable(True, False)
         self.window_root.title("Submit File Feedback")
         self.file_name = file_name
         self.submission_received = None
+        image_path = Path(__file__).parent / "Images" / "app_icon.png"
+        self.app_icon = ImageTk.PhotoImage(
+            Image.open(image_path).resize((300, 200))
+        )
+        self.window_root.iconphoto(True, self.app_icon)
         #============= FRAME ==============
         feedback_frame = tk.Frame(self.window_root)
         feedback_frame.pack(fill="both", expand=True, padx=10, pady=10)

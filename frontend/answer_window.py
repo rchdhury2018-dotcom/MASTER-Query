@@ -120,4 +120,4 @@ class AnswerWindow(tk.Frame):
 
     # ============== FEEDBACK SUBMISSION LINK ====================
     def open_submit_feedback_link(self, event):
-        FeedbackSubmission(self._filename)
+        FeedbackSubmission(self.file_frame, self._filename)
