@@ -10,7 +10,8 @@ The application consists of:
 
 The backend interprets a user's query, locates the appropriate dataset using metadata stored in PostgreSQL, retrieves the file from MinIO (or AWS S3 in production), performs lightweight data cleaning, and returns the result to the desktop application.
 
-*Note: Old Url Repo: https://sainadella1@bitbucket.org/itworksdc/data-warehouse.git*
+Notes: https://sainadella1@bitbucket.org/itworksdc/data-warehouse.git
+
 ---
 
 # Architecture
